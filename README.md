@@ -1,1 +1,5 @@
-# lernyar66-cell.github.io
+# لرن‌یار · Lernyar (نسخه‌ی وب / آیفون)
+
+آدرس: https://lernyar66-cell.github.io
+
+روی آیفون: این آدرس را در Safari باز کنید، دکمه‌ی اشتراک‌گذاری (مربع با فلش رو به بالا) را بزنید و «Add to Home Screen» را انتخاب کنید.
