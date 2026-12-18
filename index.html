@@ -19,10 +19,10 @@
 @font-face{font-family:'DL Latin';src:url(fonts/NotoSans-latin-ext.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{
   --gm:#1E4A8F;--gf:#C0394B;--gn:#2D6A4A;
-  --paper:#FBF8F1;--sheet:#FFFFFF;--rule:#EAE3D2;--ink:#14284B;--soft:#555B6E;
+  --paper:#EEF3FF;--sheet:#FFFFFF;--rule:#DCE4F7;--ink:#14284B;--soft:#555B6E;
   --margin:#B88A2E;--err:#A8324A;--gold:#D9B15A;--gold-d:#B88A2E;
   --akk:#1E4A8F;--akkbg:#E4EAF6;--dat:#2D6A4A;--datbg:#E3EFE6;
-  --chip:#F3EEDF;--shadow:0 1px 0 rgba(20,40,75,.10),0 8px 18px -12px rgba(20,40,75,.45);--r:20px;
+  --chip:#EAF1FF;--shadow:0 1px 0 rgba(20,40,75,.10),0 8px 18px -12px rgba(20,40,75,.45);--r:20px;
   --t1:#14284B;--t2:#B88A2E;--t3:#A8324A;--t4:#2F4A7C;--t5:#8A6A22;--t6:#4C6598;--t7:#6B7080;
   --heart:#C0394B;
   --fa:'DL Persian','Noto Sans Arabic',Tahoma,sans-serif;
@@ -32,12 +32,12 @@
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#0D1A33;--sheet:#15264A;--rule:#243759;--ink:#F6F1E6;--soft:#AEB8D0;--margin:#D9B15A;--err:#F08A9C;--gold-d:#D9B15A;
+  --paper:#0D1A33;--sheet:#15264A;--rule:#243759;--ink:#F1F5FF;--soft:#AEB8D0;--margin:#D9B15A;--err:#F08A9C;--gold-d:#D9B15A;
   --akk:#8DB4F0;--akkbg:#1B3358;--dat:#7FD0A0;--datbg:#173A2E;--chip:#1F3358;--heart:#F0698B;--gm:#8DB4F0;--gf:#F0698B;--gn:#7FD0A0;
-  --t1:#F6F1E6;--t2:#D9B15A;--t3:#F08A9C;--t4:#8DB4F0;--t5:#C9A24F;--t6:#9DB4E0;--t7:#9AA5BE;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#0D1A33;--sheet:#15264A;--rule:#243759;--ink:#F6F1E6;--soft:#AEB8D0;--margin:#D9B15A;--err:#F08A9C;--gold-d:#D9B15A;
+  --t1:#F1F5FF;--t2:#D9B15A;--t3:#F08A9C;--t4:#8DB4F0;--t5:#C9A24F;--t6:#9DB4E0;--t7:#9AA5BE;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#0D1A33;--sheet:#15264A;--rule:#243759;--ink:#F1F5FF;--soft:#AEB8D0;--margin:#D9B15A;--err:#F08A9C;--gold-d:#D9B15A;
   --akk:#8DB4F0;--akkbg:#1B3358;--dat:#7FD0A0;--datbg:#173A2E;--chip:#1F3358;--heart:#F0698B;--gm:#8DB4F0;--gf:#F0698B;--gn:#7FD0A0;
-  --t1:#F6F1E6;--t2:#D9B15A;--t3:#F08A9C;--t4:#8DB4F0;--t5:#C9A24F;--t6:#9DB4E0;--t7:#9AA5BE;color-scheme:dark}
+  --t1:#F1F5FF;--t2:#D9B15A;--t3:#F08A9C;--t4:#8DB4F0;--t5:#C9A24F;--t6:#9DB4E0;--t7:#9AA5BE;color-scheme:dark}
 .g-m{color:var(--gm)!important}.g-f{color:var(--gf)!important}.g-n{color:var(--gn)!important}
 *{box-sizing:border-box;margin:0}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -322,9 +322,9 @@ html,body{overflow-x:clip}
 .vd-nop{font-family:var(--fa);font-size:16px;color:var(--soft);font-weight:700}
 
 /* ================= نسخه‌ی بصری جدید (داشبورد، نوار پایین، واژه‌آموزی) ================= */
-:root{--paper:#EEE5D0;--sheet:#FFFBF1;--rule:#DCD0B4;--chip:#E6DBC2;--shadow:0 1px 0 rgba(20,40,75,.08),0 10px 22px -14px rgba(20,40,75,.5)}
+:root{--paper:#E6EDFF;--sheet:#FFFFFF;--rule:#C9D5F0;--chip:#DCE4F7;--shadow:0 1px 0 rgba(20,40,75,.08),0 10px 22px -14px rgba(20,40,75,.5)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0D1A33;--sheet:#15264A;--rule:#243759;--chip:#1F3358}}
-body{background:linear-gradient(180deg,#E7DCC0 0,#EEE5D0 220px,#F1EADA 100%) fixed}
+body{background:linear-gradient(180deg,#EEF3FF 0,#E6EDFF 220px,#EEF3FF 100%) fixed}
 @media (prefers-color-scheme:dark){body{background:#0D1A33}}
 header.bar{background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:2px solid var(--gold)}
 .search{box-shadow:var(--shadow);border-color:var(--gold-d);margin-top:10px}
@@ -337,7 +337,7 @@ header.bar{background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-f
 .tile .n{position:absolute;inset-block-start:16px;inset-inline-end:16px;inset-block-end:auto;font-family:var(--fa);font-style:normal;font-weight:700;font-size:15px;line-height:1.7;color:#fff;background:rgba(255,255,255,.22);border-radius:999px;padding:0 12px}
 .tile.wide{grid-column:1/-1;min-height:158px}
 .tile.wide b{font-size:30px}
-.tile .tag{position:absolute;inset-block-start:16px;inset-inline-end:16px;font-style:normal;font-family:var(--lat);font-weight:700;font-size:14px;background:#14284B;color:#F6F1E6;border-radius:999px;padding:1px 12px}
+.tile .tag{position:absolute;inset-block-start:16px;inset-inline-end:16px;font-style:normal;font-family:var(--lat);font-weight:700;font-size:14px;background:#14284B;color:#F1F5FF;border-radius:999px;padding:1px 12px}
 .t-dict{background:linear-gradient(150deg,#3A68AE,#213F73)}
 .t-verb{background:linear-gradient(150deg,#3A9983,#1F6B5A)}
 .t-learn{background:linear-gradient(135deg,#EEC768,#C98C2B);color:#14284B}
@@ -347,7 +347,7 @@ header.bar{background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-f
 .tile:active{transform:scale(.98)}
 .dock{position:fixed;inset-inline:0;bottom:0;margin:0 auto;max-width:480px;display:none;grid-template-columns:repeat(4,1fr);background:#14284B;border-radius:24px 24px 0 0;padding:8px 6px calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 26px -12px rgba(20,40,75,.7);z-index:12}
 body.home .dock{display:grid}
-.dock button{display:flex;flex-direction:column;align-items:center;gap:3px;color:#F6F1E6;padding:6px 2px;border-radius:14px;font-size:13.5px;line-height:1.3;text-align:center}
+.dock button{display:flex;flex-direction:column;align-items:center;gap:3px;color:#F1F5FF;padding:6px 2px;border-radius:14px;font-size:13.5px;line-height:1.3;text-align:center}
 .dock button:active{background:rgba(255,255,255,.1)}
 .dock svg{width:26px;height:26px;fill:none;stroke:#D9B15A;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 body.home main{padding-bottom:116px}
@@ -466,13 +466,13 @@ button.bx{font-family:inherit;width:100%;display:block;cursor:pointer}
 .brand .bw,.brand .lang{display:none}
 
 /* برگه‌ی کامل واژه: روشن‌تر و نزدیک به سفید (فقط تم روشن) */
-@media (prefers-color-scheme:light){#s-entry{--sheet:#FFFFFE;--rule:#E9E2CF;--chip:#EFE9D8}}
-:root[data-theme="light"] #s-entry{--sheet:#FFFFFE;--rule:#E9E2CF;--chip:#EFE9D8}
+@media (prefers-color-scheme:light){#s-entry{--sheet:#FFFFFE;--rule:#DCE4F7;--chip:#EAF1FF}}
+:root[data-theme="light"] #s-entry{--sheet:#FFFFFE;--rule:#DCE4F7;--chip:#EAF1FF}
 
 /* همه‌ی پس‌زمینه‌ها: سه درجه روشن‌تر (فقط تم روشن) */
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--paper:#F7F2E5;--sheet:#FFFFFE;--rule:#E9E2CF;--chip:#EFE9D8}
- body{background:linear-gradient(180deg,#F0E8D2 0,#F7F2E5 220px,#FAF7EE 100%) fixed}}
-:root[data-theme="light"]{--paper:#F7F2E5;--sheet:#FFFFFE;--rule:#E9E2CF;--chip:#EFE9D8}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--paper:#F3F6FF;--sheet:#FFFFFE;--rule:#DCE4F7;--chip:#EAF1FF}
+ body{background:linear-gradient(180deg,#EEF3FF 0,#F3F6FF 220px,#EEF3FF 100%) fixed}}
+:root[data-theme="light"]{--paper:#F3F6FF;--sheet:#FFFFFE;--rule:#DCE4F7;--chip:#EAF1FF}
 
 /* داشبورد: فقط ۳ رنگ (آبی، طلایی، رز) با درجه‌های روشن/تیره */
 .t-dict{background:linear-gradient(150deg,#3A68AE,#213F73)}
@@ -726,6 +726,105 @@ main{padding-top:14px}
 .dock button.on{background:#2459D6;color:#fff!important}
 .dock button.on svg{stroke:#fff!important}
 body.home main{padding-bottom:124px}
+.dock button{font-size:11px!important;line-height:1.25!important;gap:2px!important;padding:5px 1px!important;font-weight:600}
+.dock button span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.dock svg{width:21px!important;height:21px!important}
+body.kbd .dock{display:none!important}
+/* نوار پایین در همه‌ی صفحه‌ها ثابت؛ سربرگ همیشه بالا */
+.dock{display:grid!important}
+body.kbd .dock{display:none!important}
+main{padding-bottom:118px!important}
+header.bar{position:sticky!important;top:0!important;z-index:20}
+/* واژه‌آموزی جمع‌وجور: همه‌چیز بدون اسکرول دیده شود */
+#s-learn{font-size:15px}
+#s-learn .lpills{gap:6px;margin-bottom:6px}
+#s-learn .lp{padding:4px 0!important;min-height:0!important;border-radius:12px!important}
+#s-learn .lp b{font-size:13px!important}
+#s-learn .lprog{margin:4px 0 10px!important}
+#s-learn .lcard{padding:12px 14px!important;margin-bottom:10px!important}
+#s-learn .chip{font-size:11.5px!important;padding:1px 8px!important}
+#s-learn .row{margin-bottom:2px!important}
+#s-learn .word{font-size:34px!important;line-height:1.25!important;margin:0!important}
+#s-learn .say{width:38px!important;height:38px!important}
+#s-learn .ipa{font-size:14px!important;margin:0 0 4px!important}
+#s-learn .lmean{font-size:22px!important;font-weight:800;line-height:1.5!important;margin:2px 0 8px!important}
+#s-learn .lex{padding:8px 0 0!important;margin:0!important}
+#s-learn .lex p.de{font-size:16px!important;line-height:1.6!important}
+#s-learn .lex p.fa{font-size:13.5px!important;line-height:1.7!important;color:var(--soft)}
+#s-learn .llink{font-size:12.5px!important;padding:2px 10px!important;margin-top:6px!important}
+#s-learn .lrow{gap:8px!important;margin:0 0 8px!important}
+#s-learn .lbtn{font-size:14px!important;height:42px!important;min-height:0!important;padding:0 8px!important;margin-top:0!important;border-radius:14px!important}
+#s-learn .lbtn.main{height:46px!important;font-size:15px!important}
+#s-learn .vdgo,#s-learn .rmbox{font-size:12.5px!important;padding:4px 0!important;margin-top:6px!important}
+#s-learn .lnote{font-size:11.5px!important;line-height:1.7!important;margin-top:6px!important}
+</style>
+<style id="ly-v2">
+/* ===== v2: سبزآبی ملایم، یک‌دست ===== */
+:root{--brand2:#2563C9;--teal:#0E9C8A;--teal2:#1590A8;--soft-bg:#EAF1FF}
+.t-learn{background:linear-gradient(135deg,#1E56C8,#0FA3A3)!important}
+.t-dict,.t-fav{background:#2563C9!important}
+.t-verb,.t-pack{background:#1590A8!important}
+.t-box,.t-gram{background:#0E9C8A!important}
+.tiles .tile,.tiles .tile *{color:#fff!important}
+.tiles .tile .ic{background:rgba(255,255,255,.16)!important}
+.tile{min-height:0!important;padding:14px!important}
+.tile .ic{width:38px!important;height:38px!important;border-radius:12px!important;margin-bottom:8px!important}
+.tile b{font-size:18px!important;line-height:1.35!important}
+.tile.wide b{font-size:21px!important}
+.tile .lyd{display:block!important;font-size:12px!important;line-height:1.6!important;opacity:.88;margin-top:2px;font-weight:500}
+.lyp{background:rgba(255,255,255,.22)!important}
+/* کادر شروع: کوچک‌تر و سبز */
+.startbtn{background:linear-gradient(135deg,#0E9C8A,#14B39B)!important;padding:14px 16px!important;gap:4px!important;border-radius:18px!important;margin-bottom:12px!important;box-shadow:0 10px 22px -16px rgba(14,156,138,.9)!important}
+.startbtn .st-t{font-size:17px!important;line-height:1.5!important}
+.startbtn .st-go{font-size:13px!important;color:#FFF3C4!important}
+.startbtn .st-d{font-size:12px!important;opacity:.9}
+.startbtn .sa{width:9px!important;height:14px!important}
+/* هدر بالا و نوار پایین همیشه ثابت؛ فقط محتوا اسکرول می‌شود */
+html,body{overscroll-behavior-y:none}
+header.bar{position:fixed!important;top:0!important;left:0;right:0;z-index:30;padding-top:calc(14px + env(safe-area-inset-top,0px))!important}
+body{padding-top:var(--lyhh,120px)!important}
+main{padding-top:12px!important}
+/* کارت هدف امروز حذف شد */
+.lyhero{display:none!important}
+/* جستجو: زیباتر و راست‌چین */
+#s-home .search{position:relative;background:#fff!important;border:1.5px solid #DCE4F7!important;border-radius:18px!important;padding:0 14px!important;min-height:52px;box-shadow:0 6px 16px -12px rgba(23,32,66,.4)!important;margin:2px 0 14px!important}
+#s-home .search::before{content:"";flex:none;width:20px;height:20px;margin-inline-end:10px;background:no-repeat center/20px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232563C9' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M20 20l-3.5-3.5'/%3E%3C/svg%3E")}
+#s-home .search:focus-within{border-color:#2563C9!important;box-shadow:0 0 0 3px rgba(37,99,201,.15)!important}
+#q{text-align:center;direction:rtl;font-size:15px!important}
+#q::placeholder{text-align:center;direction:rtl;color:#8A93B0}
+#s-home .search::after{content:"";flex:none;width:20px;margin-inline-start:10px}
+#dq,#vd-q{text-align:center!important}
+#dq::placeholder,#vd-q::placeholder{text-align:center}
+/* واژه‌آموزی: دکمه‌ها در دسترس شست، دکمه‌ی قرمز بالای توضیح */
+#s-learn .lrow{margin-top:12px!important;gap:8px!important}
+#s-learn .lbtn{min-height:48px!important;font-size:15px!important}
+#s-learn .lbtn.main{min-height:50px!important;margin-top:8px!important}
+#s-learn .rmbox[data-lrn="reset"]{min-height:44px!important;font-size:13.5px!important;padding:8px 0!important;margin-top:10px!important;border-radius:14px!important}
+#s-learn .lnote{margin-top:12px!important}
+.lbactions .lbtn,#s-leitner .lbtn,#s-packs .lbtn{min-height:48px!important}
+/* دکمه‌های کرم‌رنگ قدیمی → آبی روشن */
+.lbtn:not(.main),.lp,.chip.pos,.llink,.ft-btn:not(.main):not(.ok):not(.no){background:#EAF1FF!important;color:#172042!important;border-color:#DCE4F7!important}
+.lp.on,.lp.on *{background:#2563C9!important;color:#fff!important}
+.chip.lvl{background:#0E9C8A!important;color:#fff!important}
+.lprog .bar,.ft-bar{background:#E3EAF8!important}
+.lprog .bar i,.ft-bar i{background:#0E9C8A!important}
+/* برنامه، هدف، آمار، پشتیبانی: فونت کوچک‌تر و فاصله‌ی بیشتر */
+#s-plan,#s-goal,#s-stats,#s-support{font-size:14.5px!important;line-height:1.8}
+#s-plan .ft-card,#s-goal .ft-card,#s-stats .ft-card,#s-support .ft-card{padding:16px!important;margin-bottom:14px!important}
+#s-plan h2,#s-goal h2,#s-stats h2,#s-support h2,#s-plan h3,#s-goal h3,#s-stats h3,#s-support h3,.ft-h{font-size:16.5px!important;font-weight:900;margin:14px 2px 8px!important;line-height:1.6!important}
+.ft-sub{font-size:13px!important;line-height:1.7!important;margin:12px 0 6px!important;color:#5B6585!important}
+.ft-chips{gap:8px!important;margin:4px 0 10px!important}
+.ft-chip{font-size:13px!important;padding:5px 13px!important;background:#EAF1FF!important;border:1px solid #DCE4F7!important}
+.ft-chip[aria-pressed="true"]{background:#2563C9!important;color:#fff!important;border-color:#2563C9!important}
+.ft-row{gap:8px!important;margin:8px 0!important}
+.ft-btn{font-size:14px!important;padding:9px 14px!important;border-radius:13px!important;min-height:0!important;height:auto!important}
+.ft-btn.main{background:#2563C9!important}
+.ft-num,.ft-stat b{font-size:22px!important}
+.ft-stat span,.ft-lv{font-size:12.5px!important}
+.ft-q summary{font-size:14px!important;padding:10px 4px!important}
+.ft-q p{font-size:13px!important;line-height:1.8!important}
+.ft-in{font-size:14px!important}
+#s-plan .lnote,#s-goal .lnote,#s-stats .lnote,#s-support .lnote{font-size:12px!important}
 </style>
 </head>
 <body>
@@ -767,8 +866,8 @@ body.home main{padding-bottom:124px}
 </main>
 <nav class="dock" id="dock" aria-label="بخش‌های بعدی">
   <button class="on" data-go="home" aria-label="خانه"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/></svg><span>خانه</span></button>
-  <button data-go="plan" aria-label="برنامه‌ریزی تحصیلی"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/><path d="M8 14h3M8 17h6"/></svg><span>برنامه تحصیلی</span></button>
-  <button data-go="goal" aria-label="هدف هفتگی"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4.500"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>هدف هفتگی</span></button>
+  <button data-go="plan" aria-label="برنامه‌ریزی تحصیلی"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/><path d="M8 14h3M8 17h6"/></svg><span>برنامه</span></button>
+  <button data-go="goal" aria-label="هدف هفتگی"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4.500"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>هدف</span></button>
   <button data-go="stats" aria-label="آمار"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>آمار</span></button>
   <button data-go="support" aria-label="پشتیبانی"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3.500"/><path d="M5.900 5.900l3.700 3.700M14.400 14.400l3.700 3.700M18.100 5.900l-3.700 3.700M9.600 14.400l-3.700 3.700"/></svg><span>پشتیبانی</span></button>
 </nav>
@@ -1152,7 +1251,7 @@ const Store = {
 };
 /* نسخه‌ی آزمایشی: با هر ساخت تازه، همه‌ی آمار و پیشرفت صفر می‌شود.
    پیش از انتشار نهایی RESET_ON_NEW_BUILD را false کن. */
-const BUILD_ID = '2026-12-18-mobile1', RESET_ON_NEW_BUILD = false;
+const BUILD_ID = '2026-12-18-mobile2', RESET_ON_NEW_BUILD = false;
 try {
   if (RESET_ON_NEW_BUILD && localStorage.getItem('dl_build') !== BUILD_ID) {
     const ks = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('dl_')) ks.push(k); }
@@ -2233,7 +2332,6 @@ var FEAT = (() => {
     out('support').innerHTML = `<div class="ft-h">پرسش‌های پرتکرار</div>${faq.map(q => `<details class="ft-q"><summary class="fa">${q[0]}</summary><p class="fa">${q[1]}</p></details>`).join('')}`
       + `<div class="ft-h">گزارش مشکل یا پیشنهاد</div><div class="ft-card"><textarea class="ft-in fa" id="ft-msg" placeholder="مشکل یا پیشنهادت را بنویس…"></textarea>${contact}<div class="ft-row"><button class="ft-btn main" data-pl="copymsg">کپی پیام</button></div><p class="ft-sub fa">${contact ? '' : 'پیامت را بنویس، با «کپی پیام» کپی کن و از هر راهی که با ما در تماسی برایمان بفرست.'}</p></div>`
       + `<div class="ft-h">پشتیبان‌گیری از پیشرفت</div><div class="ft-card"><p class="ft-sub fa">جعبه‌ی لایتنر، علاقه‌مندی‌ها، برنامه، هدف‌ها و آمار در یک فایل ذخیره می‌شود.</p><div class="ft-row"><button class="ft-btn main" data-pl="bk">ذخیره‌ی پشتیبان</button><button class="ft-btn" data-pl="rs">بازیابی</button></div><input type="file" id="ft-file" accept="application/json,.json" hidden></div>`
-      + `<div class="ft-h">ذخیره‌ی خودکار در فایل</div><div class="ft-card" id="auto-card"></div>`
       + `<p class="lnote fa">لرن‌یار</p>`;
     if (typeof AUTO !== 'undefined') AUTO.paint();
   }
@@ -19189,7 +19287,7 @@ if('serviceWorker' in navigator && location.protocol.indexOf('http')===0){window
 <script>
 /* ذخیره‌ی خودکار پیشرفت در یک فایل روی خود دستگاه (Chrome/Edge). اگر مرورگر داده‌ی سایت را پاک کند، از همین فایل برمی‌گردد. */
 const AUTO = (() => {
-  const OK = 'showSaveFilePicker' in window, KEEP = k => k.startsWith('dl_') && k !== 'dl_build';
+  const OK = false /* ذخیره در فایل خاموش است: پیشرفت داخل خود اپ ذخیره می‌شود */, KEEP = k => k.startsWith('dl_') && k !== 'dl_build';
   const keys = () => { const a = []; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && KEEP(k)) a.push(k); } } catch (e) {} return a; };
   const snap = () => { const o = {}; keys().forEach(k => o[k] = localStorage.getItem(k)); return JSON.stringify({app: 'vokabo', t: Date.now(), data: o}); };
   let H = null, perm = 'none', tmr = 0, busy = false, dirty = false, lastT = 0;
@@ -19287,6 +19385,56 @@ window.LYHome = function () {
 };
 addEventListener('load', () => setTimeout(() => { try { if (document.body.classList.contains('home') || document.getElementById('s-home').classList.contains('on')) window.LYHome(); } catch (e) { console.log('LYHome', e); } }, 300));
 document.addEventListener('click', e => { const b = e.target.closest('.dock [data-go]'); if (!b) return; document.querySelectorAll('.dock button').forEach(x => x.classList.toggle('on', x === b)); });
+</script>
+<script>
+/* صفحه‌کلید باز است → نوار پایین پنهان شود تا پیشنهادهای جستجو روی آن بیایند */
+document.addEventListener('focusin', e => { if (e.target.matches('input:not([type=checkbox]):not([type=radio]),textarea')) document.body.classList.add('kbd'); });
+document.addEventListener('focusout', () => setTimeout(() => { const a = document.activeElement; if (!a || !a.matches('input,textarea')) document.body.classList.remove('kbd'); }, 120));
+/* هر بار که اپ باز می‌شود (یا بعد از ۳۰ ثانیه بیرون بودن برمی‌گردد): صفحه‌ی اصلی با جستجوی خالی. پیشرفت دست نمی‌خورد. */
+window.LYFresh = function () {
+  try {
+    const q = document.getElementById('q'); if (q) { q.value = ''; q.blur(); q.dispatchEvent(new Event('input', {bubbles: true})); }
+    const r = document.getElementById('res'); if (r) r.innerHTML = '';
+    document.body.classList.remove('kbd');
+    if (typeof stack !== 'undefined') { stack.length = 0; stack.push({v: 'home'}); }
+    try { history.replaceState({v: 'home'}, ''); } catch (e) {}
+    if (typeof draw === 'function') draw({v: 'home'});
+  } catch (e) { console.log('LYFresh', e); }
+};
+addEventListener('pageshow', () => { const q = document.getElementById('q'); if (q) q.value = ''; });
+let lyHiddenAt = 0;
+document.addEventListener('visibilitychange', () => { if (document.hidden) lyHiddenAt = Date.now(); else if (lyHiddenAt && Date.now() - lyHiddenAt > 30000) window.LYFresh(); });
+document.addEventListener('pause', () => { lyHiddenAt = Date.now(); });
+document.addEventListener('resume', () => { if (lyHiddenAt && Date.now() - lyHiddenAt > 30000) { lyHiddenAt = 0; window.LYFresh(); } });
+</script>
+<script>
+/* دکمه‌ی فعال نوار پایین بر اساس صفحه‌ی فعلی */
+(function () {
+  const map = {home: 'home', plan: 'plan', goal: 'goal', stats: 'stats', support: 'support'};
+  const _show = show;
+  show = function (id, title) { const r = _show(id, title); try { const k = map[id] || ''; document.querySelectorAll('.dock button').forEach(b => b.classList.toggle('on', b.dataset.go === k)); } catch (e) {} return r; };
+})();
+</script>
+<script>
+/* v2: توضیح کوتاه زیر هر کاشی (بدون عدد) */
+(function () {
+  const D = {dict: 'معنی، تلفظ و مثال هر واژه', verb: 'صرف کامل هر فعل در همه‌ی زمان‌ها', learn: 'واژه‌های تازه را با کارت یاد بگیر', box: 'مرور هوشمند تا واژه‌ها در ذهنت بمانند', fav: 'واژه‌هایی که نشان کرده‌ای', pack: 'واژه‌ها بر اساس موضوع، با تمرین', gram: 'قاعده‌های اصلی با جدول و مثال'};
+  const put = () => Object.keys(D).forEach(k => { const t = document.querySelector('.t-' + k); if (!t || t.querySelector('.lyd')) return; const sp = document.createElement('small'); sp.className = 'lyd fa'; sp.textContent = D[k]; const b = t.querySelector('b'); b.after(sp); });
+  if (document.readyState !== 'loading') put(); else addEventListener('DOMContentLoaded', put);
+  const q = document.getElementById('q'); if (q) q.setAttribute('dir', 'rtl');
+  /* جای خالی زیر هدر ثابت */
+  const H = document.querySelector('header.bar');
+  if (H) { const f = () => document.body.style.setProperty('--lyhh', H.offsetHeight + 'px'); f(); new ResizeObserver(f).observe(H); }
+  /* دکمه‌ی برگشت گوشی اندروید: یک قدم به عقب؛ در صفحه‌ی اصلی، برنامه کوچک می‌شود */
+  const AP = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
+  if (AP) AP.addListener('backButton', () => {
+    const a = document.activeElement; if (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) { a.blur(); return; }
+    if (stack.length > 1) backNav(); else AP.minimizeApp();
+  });
+  /* دکمه‌ی «شروع دوباره» بالای توضیح */
+  const L = document.getElementById('s-learn');
+  if (L) new MutationObserver(() => { const r = L.querySelector('.rmbox[data-lrn="reset"]'), n = L.querySelector(':scope > .lnote'); if (r && n && r.nextElementSibling !== n) n.before(r); }).observe(L, {childList: true});
+})();
 </script>
 </body>
 </html>
