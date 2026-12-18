@@ -829,7 +829,7 @@ main{padding-top:12px!important}
 <style id="ly-v3">
 /* واژه‌آموزی: سه دکمه‌ی جدا با قاب و سایه، لمس سریع */
 button,a,[data-lrn],[data-go]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-#s-learn .lrow{gap:12px!important;margin:14px 4px 4px!important;grid-template-columns:1fr 1.25fr 1fr!important}
+#s-learn .lrow{gap:14px!important;margin:14px 4px 4px!important;grid-template-columns:1fr 1fr!important}
 #s-learn .lrow .lbtn{min-height:46px!important;height:46px!important;background:#fff!important;color:#172042!important;border:1.5px solid #C9D5F0!important;border-radius:15px!important;box-shadow:0 4px 0 #DCE4F7,0 8px 16px -8px rgba(23,32,66,.35)!important;font-size:14.5px!important;font-weight:800;transition:transform .08s,box-shadow .08s}
 #s-learn .lrow .lbtn[data-lrn="next"]{border-color:#2563C9!important;color:#2563C9!important;box-shadow:0 4px 0 #C9D9F7,0 8px 16px -8px rgba(37,99,201,.5)!important}
 #s-learn .lrow .lbtn:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #DCE4F7,0 3px 8px -6px rgba(23,32,66,.35)!important}
@@ -935,6 +935,52 @@ header.bar{position:fixed}
 .lytag b{font-size:14px;font-weight:900;letter-spacing:-.1px}
 .lytag small{font-size:11px;opacity:.85;font-weight:500}
 @media (max-width:340px){.lytag{display:none}}
+/* هدر جمع‌وجورتر: ردیف بازگشت کوچک‌تر؛ کادر سطح‌ها چسبیده به هدر */
+header.bar{padding-bottom:10px!important;gap:4px!important}
+.subbar{min-height:0!important;padding-top:6px!important;margin-top:2px!important}
+#ttl2{font-size:16.5px!important;line-height:1.4!important}
+#back{min-height:32px!important;padding:3px 13px!important;font-size:13px!important;border-radius:12px!important;box-shadow:0 3px 0 rgba(10,30,90,.28),0 6px 12px -8px rgba(10,30,90,.6)!important}
+body:not(.home) main{padding-top:8px!important}
+#s-learn .lpills{margin-top:0!important}
+/* هدر کوتاه‌تر (ردیف بازگشت باریک) و بدون فاصله‌ی خالی زیر آن */
+header.bar{padding-top:calc(10px + env(safe-area-inset-top,0px))!important;padding-bottom:8px!important}
+.lytag{top:calc(10px + env(safe-area-inset-top,0px))!important}
+.subbar{padding-top:4px!important;margin-top:0!important}
+#ttl2{font-size:15.5px!important}
+#back{min-height:30px!important;padding:2px 12px!important}
+body:not(.home) main{padding-top:6px!important}
+body:not(.home) #strip{display:none!important}
+.lbprog2{display:flex;align-items:center;gap:10px;margin:0 4px 10px}
+.lbprog2 .bar{flex:1;height:8px;border-radius:6px;background:#E3EAF8;overflow:hidden}
+.lbprog2 .bar i{display:block;height:100%;background:linear-gradient(90deg,#0E9C8A,#2FBF71);border-radius:6px;transition:width .25s}
+.lbprog2 span{font-size:12.5px;color:#5B6585;font-weight:700;white-space:nowrap}
+.lbsheet .lbpager > span{display:none}
+.lbsheet .lbpager button{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.lbsheet .lbpager{grid-template-columns:1fr 1fr!important;direction:rtl!important}
+.lbsheet .lbpager button{direction:ltr}
+.lbsheet .lbpager button[data-lb="snext"]{order:-1}
+.dock span{white-space:nowrap;letter-spacing:-.2px}
+@media (max-width:370px){.dock span{font-size:9.5px!important}}
+.vd-note{line-height:1.85!important;font-size:14.5px!important}
+.lyltr{display:block;direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
+.lyltr-a{direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
+.lyjust{text-align:justify!important;text-align-last:right!important;text-justify:inter-word;hyphens:none}
+.lyjust .lyltr,.lyjust .lyltr-a{text-align:left!important;text-align-last:left!important}
+.lyltr-f{direction:ltr!important;justify-content:flex-start!important}
+.gh>div{flex:1;min-width:0}
+.gh small{text-align:left!important}
+.gcard .gi small.de{direction:ltr;text-align:left}
+.cl .clh{direction:ltr}
+.ft-sw{display:inline-flex;align-items:center;gap:4px;background:#F3F7FF;border:1px solid #DCE4F7;border-radius:999px;padding:3px 3px 3px 3px}
+.ft-sw .ft-chip{border:0!important;background:transparent!important;font-size:15px!important;padding:3px 8px 3px 10px!important}
+.ft-sw .say{width:32px!important;height:32px!important;margin:0}
+.ft-sw .say svg{width:18px;height:18px}
+.ft-card.snd .ft-row>.say{width:36px!important;height:36px!important;margin:0}
+.ft-card.snd .ft-row>.say svg{width:20px;height:20px}
+/* ورب‌دونی و برگه‌ی فعل: توضیح‌ها کوچک‌تر */
+.vd-soft,.vd-rek>div,.vd-card>div:not(.vd-tense):not(.vd-seg){font-size:14px!important;line-height:1.8!important}
+#s-entry .gram p,#s-entry .rel p.fa{font-size:14px!important}
+#s-lesson .gb p.fa,#s-lesson .ft-card>p.fa,#s-lesson .tp p.fa{font-size:15px!important;line-height:1.85!important}
 </style>
 </head>
 <body>
@@ -976,7 +1022,7 @@ header.bar{position:fixed}
 </main>
 <nav class="dock" id="dock" aria-label="بخش‌های بعدی">
   <button class="on" data-go="home" aria-label="خانه"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/></svg><span>خانه</span></button>
-  <button data-go="plan" aria-label="برنامه‌ریزی تحصیلی"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/><path d="M8 14h3M8 17h6"/></svg><span>برنامه</span></button>
+  <button data-go="plan" aria-label="برنامه‌ی مطالعه"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="5" width="17" height="15.500" rx="2.500"/><path d="M3.500 10h17M8 3v4M16 3v4"/><path d="M8 14h3M8 17h6"/></svg><span>برنامه‌ی مطالعه</span></button>
   <button data-go="goal" aria-label="هدف هفتگی"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4.500"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>هدف</span></button>
   <button data-go="stats" aria-label="آمار"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><span>آمار</span></button>
   <button data-go="support" aria-label="پشتیبانی"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="3.500"/><path d="M5.900 5.900l3.700 3.700M14.400 14.400l3.700 3.700M18.100 5.900l-3.700 3.700M9.600 14.400l-3.700 3.700"/></svg><span>پشتیبانی</span></button>
@@ -1067,10 +1113,13 @@ const VD = (() => {
     ind: [['pres', 'Präsens', 'زمان حال'], ['prat', 'Präteritum', 'گذشته‌ی ساده'], ['perf', 'Perfekt', 'گذشته‌ی نقلی'], ['plus', 'Plusquamperfekt', 'گذشته‌ی بعید'], ['fut1', 'Futur I', 'آینده'], ['fut2', 'Futur II', 'آینده‌ی کامل']],
     k1: [['k1pres', 'Konjunktiv I – Präsens', 'التزامی ۱ – حال'], ['k1perf', 'Konjunktiv I – Perfekt', 'التزامی ۱ – گذشته'], ['k1fut', 'Konjunktiv I – Futur', 'التزامی ۱ – آینده']],
     k2: [['k2pres', 'Konjunktiv II – Präteritum', 'التزامی ۲ – شکل ساده'], ['k2wuerde', 'Konjunktiv II – würde-Form', 'التزامی ۲ – با würde'], ['k2perf', 'Konjunktiv II – Plusquamperfekt', 'التزامی ۲ – گذشته']],
-    pass: [['pres', 'Präsens', 'حال'], ['prat', 'Präteritum', 'گذشته‌ی ساده'], ['perf', 'Perfekt', 'گذشته‌ی نقلی'], ['plus', 'Plusquamperfekt', 'گذشته‌ی بعید'], ['fut1', 'Futur I', 'آینده'], ['fut2', 'Futur II', 'آینده‌ی کامل'], ['k1pres', 'Konjunktiv I', 'التزامی ۱'], ['k2pres', 'Konjunktiv II', 'التزامی ۲'], ['zust', 'Zustandspassiv – Präsens', 'وضعیت حاصل (حال)'], ['zustp', 'Zustandspassiv – Präteritum', 'وضعیت حاصل (گذشته)']]
+    pass: [['pres', 'Präsens', 'حال'], ['prat', 'Präteritum', 'گذشته‌ی ساده'], ['perf', 'Perfekt', 'گذشته‌ی نقلی'], ['plus', 'Plusquamperfekt', 'گذشته‌ی بعید'], ['fut1', 'Futur I', 'آینده'], ['zust', 'Zustandspassiv – Präsens', 'وضعیت حاصل (حال)'], ['zustp', 'Zustandspassiv – Präteritum', 'وضعیت حاصل (گذشته)']]
   };
+  /* Konjunktiv II ساده فقط برای فعل‌های رایج؛ بقیه با würde */
+  const K2W = ['wäre', 'hätte', 'würde', 'könnte', 'müsste', 'dürfte', 'sollte', 'wollte', 'möchte', 'wüsste', 'bräuchte', 'käme', 'ginge', 'gäbe', 'ließe', 'bliebe', 'fände', 'hielte', 'täte', 'läge', 'stünde', 'sähe', 'nähme', 'brächte', 'dächte', 'hieße', 'fiele', 'gälte'];
+  const k2ok = r => { if (r.de === 'brauchen' && r.k2 === 'brauchte') r.k2 = 'bräuchte'; return !!r.k2 && !/^berg/.test(r.k2) && K2W.some(w => r.k2 === w || r.k2.endsWith(w)); };
   const NOTE = {
-    k1: 'برای گفتار غیرمستقیم: Er sagt, er komme. اگر شکل Konj. I با Indikativ یکی باشد (علامت «=ind»)، به‌جایش Konj. II یا würde می‌آید.',
+    k1: 'Konjunktiv I تقریباً فقط در نقل‌قول غیرمستقیم و با er/sie/es به کار می‌رود: Er sagt, er komme morgen. برای بقیه‌ی شخص‌ها در آلمانی امروز از Konjunktiv II یا würde استفاده می‌شود.',
     k2: 'برای آرزو، شرط غیرواقعی و درخواست مؤدبانه: Wenn ich Zeit hätte, … / Ich würde gern …',
     pass: 'تأکید روی عمل، نه انجام‌دهنده: Das Spiel wird angefangen. (Vorgangspassiv با werden؛ Zustandspassiv با sein). Passiv فقط در کاربرد متعدی ممکن است.'
   };
@@ -1188,11 +1237,10 @@ const VD = (() => {
       h += '</div>';
     } else {
       const pass = S.mood === 'pass';
-      const idx = pass ? [0, 5] : r.only3 ? [2, 5] : [0, 1, 2, 3, 4, 5];
+      const idx = pass ? [0, 5] : (S.mood === 'k1' && r.inf !== 'sein' && r.de !== 'sein') ? [2] : r.only3 ? [2, 5] : [0, 1, 2, 3, 4, 5];
       SPEC[S.mood].forEach(([k, de, faL]) => {
-        if ((k === 'k2pres') && !pass && !r.k2) { h += `<div class="vd-tense"><h4><span class="de">${de}</span><span>${faL}</span></h4><div class="vd-soft">شکل ساده‌ی این فعل کم‌کاربرد است؛ به‌جایش همیشه از würde-Form (کارت بعدی) استفاده کنید.</div></div>`; return; }
+        if ((k === 'k2pres') && !pass && !k2ok(r)) { h += `<div class="vd-tense"><h4><span class="de">${de}</span><span>${faL}</span></h4><div class="vd-soft">شکل ساده‌ی این فعل کم‌کاربرد است؛ به‌جایش همیشه از würde-Form (کارت بعدی) استفاده کنید.</div></div>`; return; }
         h += `<div class="vd-tense"><h4><span class="de">${de}</span><span>${faL}</span></h4>`;
-        if (k === 'k2pres' && !pass && r.k2 === r.prat) h += '<div class="vd-soft">شکل Konj. II فعل‌های باقاعده با Präteritum یکی است؛ برای فرق گذاشتن معمولاً از würde-Form استفاده می‌شود.</div>';
         idx.forEach(i => {
           const segs = sentence(r, {k, pass}, i, S.sub, auxSel);
           let ex = '';
@@ -1363,7 +1411,7 @@ const Store = {
 };
 /* نسخه‌ی آزمایشی: با هر ساخت تازه، همه‌ی آمار و پیشرفت صفر می‌شود.
    پیش از انتشار نهایی RESET_ON_NEW_BUILD را false کن. */
-const BUILD_ID = '2026-12-18-mobile3', RESET_ON_NEW_BUILD = false;
+const BUILD_ID = '2026-12-18-mobile4', RESET_ON_NEW_BUILD = false;
 try {
   if (RESET_ON_NEW_BUILD && localStorage.getItem('dl_build') !== BUILD_ID) {
     const ks = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('dl_')) ks.push(k); }
@@ -1559,10 +1607,12 @@ let fav = Store.get('dl_fav', {});
 const HEART = '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.8 6.2 4.8c2 0 3.5 1.1 4.4 2.5.4.6 1.4.6 1.8 0 .9-1.4 2.4-2.5 4.4-2.5 3.5 0 5.3 3.6 3.8 7C19.5 16.4 12 21 12 21z"/></svg>';
 const heartMark = id => fav[id] ? '<i class="hm" aria-label="علاقه‌مندی">♥</i>' : '';
 const SAY = (() => {
-  const ok = typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  /* اندروید (Capacitor): وب‌ویو speechSynthesis ندارد، پس از موتور گفتار خود گوشی استفاده می‌کنیم */
+  const NT = typeof window !== 'undefined' && window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.TextToSpeech;
+  const ok = !!NT || (typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window);
   let voice = null, nVoices = 0, seq = 0, wd = 0, cur = null;
   const pick = () => { try { const vs = speechSynthesis.getVoices() || []; nVoices = vs.length; voice = vs.find(v => new RegExp('^' + LANG.tts.replace('-', '[-_]'), 'i').test(v.lang)) || vs.find(v => new RegExp('^' + LANG.code, 'i').test(v.lang)) || null; } catch (x) {} };
-  if (ok) { pick(); try { speechSynthesis.addEventListener('voiceschanged', pick); document.addEventListener('visibilitychange', () => { if (!document.hidden) { pick(); try { speechSynthesis.cancel(); } catch (x) {} } }); } catch (x) {} }
+  if (ok && !NT) { pick(); try { speechSynthesis.addEventListener('voiceschanged', pick); document.addEventListener('visibilitychange', () => { if (!document.hidden) { pick(); try { speechSynthesis.cancel(); } catch (x) {} } }); } catch (x) {} }
   const clean = s => String(s).replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').split(/\s*[\/(]/)[0].replace(/\s+/g, ' ').trim();
   const attr = s => clean(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;');
   const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L12 18.5v-13L7.6 9.5H4z"/><path d="M15 8.6a4.6 4.6 0 0 1 0 6.8M17.4 6.2a8 8 0 0 1 0 11.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>';
@@ -1576,6 +1626,13 @@ const SAY = (() => {
     btn(text) { return ok ? `<button class="say" data-say="${attr(text)}" aria-label="تلفظ واژه">${ICON}</button>` : ''; },
     speak(text, slow) {
       if (!ok) { toast('این دستگاه از خواندن متن پشتیبانی نمی‌کند'); return; }
+      if (NT) {
+        const t = clean(text);
+        NT.stop().catch(() => {}).then(() => NT.speak({text: t, lang: LANG.tts, rate: slow ? 0.6 : 0.9, pitch: 1.0, volume: 1.0, category: 'playback'})).catch(e => {
+          NT.getSupportedLanguages().then(r => { const L = (r && r.languages) || []; toast(L.some(l => /^de/i.test(l)) ? 'تلفظ پاسخ نداد؛ یک بار دیگر بزنید' : 'صدای آلمانی روی این گوشی نصب نیست؛ در تنظیمات «تبدیل متن به گفتار» آلمانی را اضافه کنید'); }).catch(() => toast('تلفظ پاسخ نداد؛ یک بار دیگر بزنید'));
+        });
+        return;
+      }
       try {
         if (!voice) pick();
         const ss = speechSynthesis, id = ++seq;
@@ -1911,8 +1968,9 @@ var LB = (() => {
     const start = due.length ? `<div class="lbcount fa">مرور امروز · ${fa(due.length)} واژه</div><div class="lbmodes"><button class="lbmode${mode === 'flip' ? ' last' : ''}" data-lb="start" data-m="flip"><b class="fa">مرور سریع</b><small class="fa">کارت را بچرخان و خودت بگو بلد بودی یا نه</small></button><button class="lbmode${mode === 'act' ? ' last' : ''}" data-lb="start" data-m="act"><b class="fa">تمرین فعال</b><small class="fa">از بین چند گزینه جواب درست را انتخاب کن</small></button></div>` : `<div class="lbnone fa">${ids.length ? 'امروز واژه‌ای برای مرور نیست.' : 'جعبه هنوز خالی است. از برگه‌ی یک واژه، «افزودن به جعبه لایتنر» را بزنید.'}</div>`;
     out().innerHTML = `<div class="lbday fa">روز ${fa(st.day)} جعبه</div><div class="boxes">${houses}</div>${start}<p class="lnote fa">روی هر خانه بزنید تا اتاق‌ها و واژه‌هایش را ببینید.</p>`;
   }
-  function houseView(h) {
+  function houseView(h, back) {
     view = {v: 'house', h};
+    if (!back && N(h) === 1 && Object.keys(box).some(i => box[i] === h)) { roomView(h, 1); view = {v: 'house', h, one: 1}; return; }
     const ids = Object.keys(box).filter(i => box[i] === h);
     let rooms = '';
     for (let r = 1; r <= N(h); r++) {
@@ -1925,6 +1983,7 @@ var LB = (() => {
     view = {v: 'room', h, r};
     const ids = Object.keys(box).filter(i => box[i] === h && st.w[i].r === r).sort((a, b) => st.w[a].due - st.w[b].due || (a < b ? -1 : 1));
     ctx = {ids, i: 0, h, r};
+    if (ids.length) { keep = true; go({v: 'entry', id: ids[0], lbc: 1}); return; }
     const rows = ids.length ? ids.map(id => { const x = idx(id); return `<div class="lbw"><button class="res" data-lb="sheet" data-i="${ids.indexOf(id)}"><b class="de ${gcl(x)}">${x[1]}</b><small>${x[3]}</small></button><button class="lbx" data-lb="rmw" data-w="${id}" aria-label="خارج کردن از جعبه">✕</button></div>`; }).join('') : '<div class="lbnone fa">این اتاق خالی است.</div>';
     out().innerHTML = `${backBtn('house', BOXN[h - 1])}<h2 class="lbh fa">${BOXN[h - 1]} · اتاق ${fa(r)}</h2><div class="results on">${rows}</div>`;
   }
@@ -1999,14 +2058,15 @@ var LB = (() => {
   }
   function card(e) {
     const id = e.id, m = e.meanings[0], x = m.ex[0], lv = (INDEX.find(r => r[0] === id) || [])[5] || '';
-    return `<div class="lbsheet"><article class="lcard"><div class="row"><span class="chip pos">${e.posLabel || POSFA[e.pos]}</span>${lv ? `<span class="chip lvl">${lv}</span>` : ''}<span class="chip pos fa">${BOXN[ctx.h - 1]} · اتاق ${fa(ctx.r)}</span><button class="heart sm" style="margin-inline-start:auto" data-fav="${id}" aria-pressed="${fav[id] ? 'true' : 'false'}" aria-label="علاقه‌مندی">${HEART}</button></div>
+    const n = ctx.ids.length, pc = Math.round((ctx.i + 1) * 100 / n);
+    return `<div class="lbsheet"><div class="lbprog2"><div class="bar"><i style="width:${pc}%"></i></div><span class="fa">${fa(ctx.i + 1)} از ${fa(n)}</span></div><article class="lcard"><div class="row"><span class="chip pos">${e.posLabel || POSFA[e.pos]}</span>${lv ? `<span class="chip lvl">${lv}</span>` : ''}<span class="chip pos fa">${BOXN[ctx.h - 1]} · اتاق ${fa(ctx.r)}</span><button class="heart sm" style="margin-inline-start:auto" data-fav="${id}" aria-pressed="${fav[id] ? 'true' : 'false'}" aria-label="علاقه‌مندی">${HEART}</button></div>
       ${SAY.row(e.de, e.pos === 'noun' ? gcl(id) : '')}<p class="ipa de">${nwIpa(e.ipa)}</p>${lyArt(e)}
       <p class="lmean fa">${lt(m.fa)}</p>${x ? `<div class="lex"><p class="de">${wrap(x.de)}</p><p class="fa">${lt(x.fa)}</p></div>` : ''}
       <button class="llink" data-lb="full">برگه‌ی کامل واژه ›</button></article>${ctx.ids.length > 1 ? '<p class="lbhint fa">برای واژه‌ی بعدی یا قبلی، کارت را به چپ یا راست بکش.</p>' : ''}${controls(id)}</div>`;
   }
   function controls(id) {
     const n = ctx.ids.length, due = isDue(id);
-    const nav = n > 1 ? `<div class="lbpager"><button data-lb="sprev" ${ctx.i ? '' : 'disabled'}>‹ قبلی</button><span class="fa">${fa(ctx.i + 1)} از ${fa(n)}</span><button data-lb="snext" ${ctx.i < n - 1 ? '' : 'disabled'}>بعدی ›</button></div>` : '';
+    const nav = n > 1 ? `<div class="lbpager"><button data-lb="sprev" ${ctx.i ? '' : 'disabled'}><svg class="ar" viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> قبلی</button><span class="fa">${fa(ctx.i + 1)} از ${fa(n)}</span><button data-lb="snext" ${ctx.i < n - 1 ? '' : 'disabled'}>بعدی <svg class="ar" viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>` : '';
     const grade = due ? `<div class="grade"><button class="g-no" data-lb="sans" data-v="0">هنوز نه</button><button class="g-yes" data-lb="sans" data-v="1">بلد بودم</button></div>` : `<div class="lbnone fa">${(() => { const k = st.w[id].due - st.day; return k <= 1 ? 'نوبت مرور این واژه فردا است.' : 'نوبت مرور این واژه ' + fa(k) + ' روز دیگر است.'; })()}</div>`;
     return `${nav}${grade}<button class="rmbox" data-lb="srm">خارج کردن از جعبه لایتنر</button>`;
   }
@@ -2037,7 +2097,7 @@ var LB = (() => {
     else if (a === 'rmw') { delete box[d.w]; delete st.w[d.w]; save(); toast('از جعبه لایتنر خارج شد'); roomView(view.h, view.r); }
   }
   return {
-    open() { sync(); show('leitner', 'جعبه لایتنر'); if (view.v === 'room' && ctx && ctx.ids.length) roomView(view.h, view.r); else if (view.v === 'house') houseView(view.h); else main(); },
+    open() { sync(); show('leitner', 'جعبه لایتنر'); if (view.v === 'room' || (view.v === 'house' && view.one)) { if (N(view.h) > 1) houseView(view.h, 1); else main(); } else if (view.v === 'house') houseView(view.h, 1); else main(); },
     entering(lbc) { if (keep || lbc) keep = false; else ctx = null; },
     card,
     swipe(dir) { if (!ctx) return; const n = ctx.ids.length; const j = ctx.i + dir; if (j < 0 || j >= n) return; ctx.i = j; sheet(); },
@@ -2076,7 +2136,7 @@ const LRN = (() => {
     ids.sort((a, b) => kk(a) - kk(b));
     cache = {key, ids}; save(); return ids;
   }
-  const done = id => st.seen[id] || st.know[id] || (!FRESH_START && box[id]);
+  const done = id => st.seen[id] || (!FRESH_START && box[id]);
   const left = lv => pool(lv).filter(r => !done(r[0])).length;
   function nextId(lv) { return order(lv).find(id => !done(id) && id !== cur) || null; }
   async function open() {
@@ -2103,7 +2163,7 @@ const LRN = (() => {
         <p class="lmean fa">${lt(m.fa)}</p>
         ${x ? `<div class="lex"><p class="de">${wrap(x.de)}</p><p class="fa">${lt(x.fa)}</p></div>` : ''}
         <button class="llink" data-id="${e.id}">برگه‌ی کامل واژه ›</button></article>
-        <div class="lrow"><button class="lbtn" data-lrn="next">بعدی <svg class="ar" viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="lbtn" data-lrn="know">این را بلدم</button><button class="lbtn" data-lrn="prev" ${H().length ? '' : 'disabled'}><svg class="ar" viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> قبلی</button></div>
+        <div class="lrow"><button class="lbtn" data-lrn="next">بعدی <svg class="ar" viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><path d="M2 2l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="lbtn" data-lrn="prev" ${H().length ? '' : 'disabled'}><svg class="ar" viewBox="0 0 10 16" width="10" height="16" aria-hidden="true"><path d="M8 2L2 8l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> قبلی</button></div>
         <button class="lbtn main ${inBox ? 'done' : ''}" data-lrn="add">${inBox ? 'در جعبه لایتنر است ✓' : 'افزودن به جعبه لایتنر'}</button>${inBox ? `<button class="rmbox" data-rm="${e.id}" data-ctx="learn">خارج کردن از جعبه لایتنر</button>` : ''}${e.pos === 'verb' ? `<button class="vdgo" data-vdgo="${e.id}">صرف کامل فعل در ورب‌دونی ›</button>` : ''}`;
     }
     const rest = left(lv), seen = total - rest;
@@ -2114,11 +2174,11 @@ const LRN = (() => {
   async function act(a, v) {
     const lv = st.lv;
     if (a === 'lv') { st.lv = v; fwd = []; if (FRESH_START) { st.seen = {}; st.know = {}; st.hist = {}; st.cur = {}; cur = null; cur = nextId(v); } else { cur = st.cur[v] || nextId(v); } save(); await render(); return; }
-    if (a === 'reset') { if (cur && !confirm('این سطح از ابتدا شروع شود؟ پیشرفت واژه‌آموزی همین سطح پاک می‌شود (جعبه لایتنر دست‌نخورده می‌ماند).')) return; pool(lv).forEach(r => { delete st.seen[r[0]]; delete st.know[r[0]]; }); cache = {}; st.hist[lv] = []; fwd = []; cur = null; save(); cur = nextId(lv); st.cur[lv] = cur; save(); await render(); window.scrollTo(0, 0); return; }
+    if (a === 'reset') { if (cur && !confirm('این سطح از ابتدا شروع شود؟ پیشرفت واژه‌آموزی همین سطح پاک می‌شود (جعبه لایتنر دست‌نخورده می‌ماند).')) return; pool(lv).forEach(r => { delete st.seen[r[0]]; delete st.know[r[0]]; }); st.seed[lv] = 1 + Math.floor(Math.random() * 1e9); cache = {}; st.hist[lv] = []; fwd = []; cur = null; save(); cur = nextId(lv); st.cur[lv] = cur; save(); await render(); window.scrollTo(0, 0); return; }
     if (a === 'prev') { const h = H(); if (h.length) { if (cur) fwd.push(cur); cur = h.pop(); save(); await render(); window.scrollTo(0, 0); } return; }
     if (!cur) return;
     if (a === 'add') { if (!box[cur]) { LB.add(cur); toast('به جعبه لایتنر اضافه شد'); } }
-    else if (a === 'know') { st.know[cur] = 1; toast('دیگر نمایش داده نمی‌شود'); }
+
     st.seen[cur] = 1; H().push(cur); save();
     cur = fwd.length ? fwd.pop() : nextId(lv); st.cur[lv] = cur; save(); await render(); window.scrollTo(0, 0);
   }
@@ -2337,7 +2397,7 @@ var FEAT = (() => {
     return h;
   }
   function plan() {
-    show('plan', 'برنامه تحصیلی');
+    show('plan', 'برنامه‌ی مطالعه');
     if (!PR || prEdit) { out('plan').innerHTML = profForm(); return; }
     const ws = wstart(T()), k = pSel, ts = tasksOn(k);
     const strip = Array.from({length: 7}, (_, i) => { const d = add(ws, i); return `<button class="ft-day ${d === k ? 'on' : ''} ${d === T() ? 'today' : ''}" data-pl="day" data-k="${d}">${DN[i]}<b>${pfd.format(dateOf(d))}</b><i class="${dayState2(d)}"></i></button>`; }).join('');
@@ -19236,9 +19296,9 @@ var PATH = (() => {
     const l = LESSONS.find(x => x.id === id) || (window.GRAMS || []).find(x => x.id === id); if (!l) return open();
     const m = byId(), ents = await Promise.all(l.w.map(w => getEntry(w).catch(() => null)));
     const rows = l.w.map((w, i) => { const r = m[w], e = ents[i]; if (!r) return ''; return `<div class="lwr"><button class="res" data-id="${w}"><b class="de ${gcl(r)}">${art(r)}${r[1]}</b><small>${shortGloss(r[3])}</small>${e ? ipf(e) : ''}</button>${SAY.btn(r[1])}</div>`; }).join('');
-    const chipsOf = a => a.map(w => { const r = m[w]; return r ? `<button class="ft-chip de" data-id="${w}">${r[1]}</button>` : ''; }).join('');
-    const snd = (l.letters ? '<div class="ft-h">۲۶ حرف الفبا</div>' + l.letters.map(x => `<div class="ft-card snd"><div class="ft-row"><b class="de sp">${x[0]}</b><span class="fa lnm">${x[1]}</span></div><p class="fa">${lt(x[2])}</p><div class="ft-chips">${chipsOf(x[3])}</div></div>`).join('') : '')
-      + (l.special ? '<div class="ft-h">چهار حرف ویژه‌ی آلمانی</div>' + l.special.map(x => `<div class="ft-card snd"><div class="ft-row"><b class="de sp">${x[0]}</b></div><p class="fa">${lt(x[1])}</p><div class="ft-chips">${chipsOf(x[2])}</div></div>`).join('') : '')
+    const chipsOf = a => a.map(w => { const r = m[w]; return r ? `<span class="ft-sw"><button class="ft-chip de" data-id="${w}">${r[1]}</button>${SAY.btn(r[1])}</span>` : ''; }).join('');
+    const snd = (l.letters ? '<div class="ft-h">۲۶ حرف الفبا</div>' + l.letters.map(x => `<div class="ft-card snd"><div class="ft-row"><b class="de sp">${x[0]}</b><span class="fa lnm">${x[1]}</span>${SAY.btn(x[0].trim().split(/\s+/)[0].toUpperCase())}</div><p class="fa">${lt(x[2])}</p><div class="ft-chips">${chipsOf(x[3])}</div></div>`).join('') : '')
+      + (l.special ? '<div class="ft-h">چهار حرف ویژه‌ی آلمانی</div>' + l.special.map(x => `<div class="ft-card snd"><div class="ft-row"><b class="de sp">${x[0]}</b>${SAY.btn(x[0].trim().toUpperCase() === 'SS' ? 'ß' : x[0].trim().toUpperCase())}</div><p class="fa">${lt(x[1])}</p><div class="ft-chips">${chipsOf(x[2])}</div></div>`).join('') : '')
       + (l.sounds ? '<div class="ft-h">ترکیب‌های مهم</div>' + l.sounds.map(x => `<div class="ft-card snd"><div class="ft-row"><b class="de sp">${x[0]}</b></div><p class="fa">${lt(x[1])}</p><div class="ft-chips">${chipsOf(x[2])}</div></div>`).join('') : '');
     const exr = (pre, de, faT, en) => `<div class="ex"><div class="exr"><p class="de">${pre}${wrap(de)}</p>${SAY.btn(de)}</div><p class="fa">${lt(faT)}</p>${en ? `<p class="en">${en}</p>` : ''}</div>`;
     const sen = l.s.length ? `<div class="ft-h">جمله‌ها</div><div class="ft-card">${l.s.map(x => exr('', x[0], x[1])).join('')}</div>` : '';
@@ -19563,7 +19623,14 @@ document.addEventListener('resume', () => { if (lyHiddenAt && Date.now() - lyHid
   const q = document.getElementById('q'); if (q) q.setAttribute('dir', 'rtl');
   /* جای خالی زیر هدر ثابت */
   const H = document.querySelector('header.bar');
-  if (H) { const f = () => document.body.style.setProperty('--lyhh', H.offsetHeight + 'px'); f(); new ResizeObserver(f).observe(H); }
+  if (H) {
+    /* فاصله‌ی زیر هدر ثابت = لبه‌ی پایینِ واقعیِ هدر روی صفحه (روی هر گوشی دقیق) */
+    const f = () => { const b = Math.ceil(H.getBoundingClientRect().bottom); if (b > 20) document.body.style.setProperty('--lyhh', b + 'px'); };
+    f(); new ResizeObserver(f).observe(H); addEventListener('resize', f); addEventListener('load', f);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(f);
+    [100, 400, 1000, 2500].forEach(t => setTimeout(f, t));
+    if (typeof show === 'function') { const _s = show; window.show = show = function () { const r = _s.apply(this, arguments); f(); return r; }; }
+  }
   /* دکمه‌ی برگشت گوشی اندروید: یک قدم به عقب؛ در صفحه‌ی اصلی، برنامه کوچک می‌شود */
   const AP = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
   if (AP) AP.addListener('backButton', () => {
@@ -19648,6 +19715,73 @@ document.addEventListener('resume', () => { if (lyHiddenAt && Date.now() - lyHid
 </script>
 <script>
 (function () { const H = document.querySelector('header.bar'); if (!H || H.querySelector('.lytag')) return; const t = document.createElement('div'); t.className = 'lytag fa'; t.innerHTML = '<b>یار آموزشی تو</b><small>برای یادگیری زبان آلمانی</small>'; H.appendChild(t); })();
+</script>
+<script>
+/* توضیح‌ها: هر جمله از سطر تازه؛ مثال‌های جدا‌شده با «/» یا بعد از «:» هم در سطر جدا */
+window.LYSplit = (function () {
+  const SEL = ['.vd-note', '#s-lesson p.fa', 'p.ft-sub', 'p.lnote', 'p.pkintro', '#s-support details p', '#s-entry .gram p', '#s-entry .rel p.fa', '#s-entry .ex p.fa', '.lbnone', '#s-fav .empty', '.vd-soft', '.vd-rek>div'];
+  const ABBR = /(^|[\s(])(z|B|d|h|bzw|usw|ca|Nr|etc|u|a|vgl|Dr|Fr|Hr|S|o|ä|evtl|ggf|inkl|Jh|bspw|[A-Za-zÄÖÜäöü]|\d+)$/;
+  const RX = /([.؟?!])([»"')\]]?)(\s+)(?=\S)|\s+\/\s+|(:)(\s+)(?=[A-ZÄÖÜ«"„])/g;
+  function run(el) {
+    if (el.dataset.lysp) return; el.dataset.lysp = 1;
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), ns = []; let n; while ((n = w.nextNode())) ns.push(n);
+    if (!ns.length) return;
+    const starts = []; let full = ''; ns.forEach(t => { starts.push(full.length); full += t.nodeValue; });
+    const cuts = []; let m; RX.lastIndex = 0;
+    while ((m = RX.exec(full))) {
+      if (m[1]) { if (m[1] === '.' && (ABBR.test(full.slice(0, m.index)) || full[m.index - 1] === '.')) continue; cuts.push([m.index + m[1].length + (m[2] || '').length, m.index + m[0].length]); }
+      else if (m[4]) cuts.push([m.index + 1, m.index + m[0].length]);
+      else cuts.push([m.index, m.index + m[0].length]);
+    }
+    const locate = pos => { let i = ns.length - 1; while (i > 0 && starts[i] > pos) i--; return [i, pos - starts[i]]; };
+    for (let c = cuts.length - 1; c >= 0; c--) {
+      const [s0, e0] = cuts[c];
+      /* حذف فاصله‌ها (ممکن است در چند گره باشد) */
+      for (let i = 0; i < ns.length; i++) { const a = starts[i], b = a + ns[i].nodeValue.length; const lo = Math.max(a, s0), hi = Math.min(b, e0); if (lo < hi) { const v = ns[i].nodeValue; ns[i].nodeValue = v.slice(0, lo - a) + '\u0000'.repeat(hi - lo) + v.slice(hi - a); } }
+      const [i, off] = locate(s0), A = ns[i];
+      const br = document.createElement('br');
+      if (off > 0 && off < A.nodeValue.length) { const B = A.splitText(off); A.after(br); ns.splice(i + 1, 0, B); starts.splice(i + 1, 0, starts[i] + off); }
+      else if (off === 0) { let t = A; while (t.parentNode !== el && t === t.parentNode.firstChild) t = t.parentNode; t.before(br); }
+      else { let t = A; while (t.parentNode !== el && t === t.parentNode.lastChild) t = t.parentNode; t.after(br); }
+    }
+    ns.forEach(t => { if (t.nodeValue.includes('\u0000')) t.nodeValue = t.nodeValue.replace(/\u0000/g, ''); });
+    const FA = /[\u0600-\u06FF]/;
+    if (FA.test(el.textContent) && !el.closest('button')) el.classList.add('lyjust');
+    /* کل متن آلمانی است: کل کادر چپ‌چین */
+    if (!FA.test(el.textContent) && /[A-Za-zÄÖÜäöüß]/.test(el.textContent)) { el.classList.add('lyltr'); return; }
+    if (!cuts.length) return;
+    /* سطرهای تمام‌آلمانی: چپ‌چین و از لبه‌ی چپ کادر */
+    el.querySelectorAll('span, b').forEach(x => { if (x.querySelector('br') && !FA.test(x.textContent)) x.classList.add('lyltr'); });
+    const kids = Array.from(el.childNodes), groups = [[]];
+    kids.forEach(k => { if (k.nodeName === 'BR') groups.push(k, []); else groups[groups.length - 1].push(k); });
+    groups.forEach((g, gi) => {
+      if (!Array.isArray(g) || !g.length) return;
+      const txt = g.map(k => k.textContent).join('').trim();
+      if (!txt || FA.test(txt)) return;
+      const w = document.createElement('span'); w.className = 'lyltr'; g[0].before(w); g.forEach(k => w.appendChild(k));
+      const pv = groups[gi - 1], nx = groups[gi + 1];
+      if (pv && pv.nodeName === 'BR') pv.remove(); if (nx && nx.nodeName === 'BR') nx.remove();
+    });
+  }
+  /* هر بلوک متنی که تماماً آلمانی است (و وسط‌چین نیست) از لبه‌ی چپ شروع شود */
+  const FA2 = /[\u0600-\u06FF]/, LA = /[A-Za-zÄÖÜäöüß]{2}/, INL = /^(SPAN|B|I|EM|STRONG|BR|A|SMALL|SUP|SUB|U|MARK|BDI|BDO|WBR)$/;
+  const SKIP = 'button,header,nav,.dock,#strip,input,textarea,select,.forms,.lyltr,[contenteditable]';
+  function ltr(root) {
+    root.querySelectorAll('p,li,td,th,dd,dt,h2,h3,h4,h5,small,div,span,b').forEach(x => {
+      for (const c of x.children) if (!INL.test(c.tagName)) return;
+      const t = x.textContent; if (x.dataset.lyl === String(t.length)) return; x.dataset.lyl = t.length;
+      if (!t.trim() || FA2.test(t) || !LA.test(t)) return;
+      if (x.closest(SKIP) || !x.offsetParent) return;
+      const cs = getComputedStyle(x); if (!/block|list-item|table-cell/.test(cs.display)) return;
+      const ta = cs.textAlign; if (!(ta === 'right' || (ta === 'start' && cs.direction === 'rtl') || (ta === 'end' && cs.direction === 'ltr'))) return;
+      x.classList.add('lyltr-a');
+    });
+    root.querySelectorAll('.ft-chips').forEach(x => { if (!FA2.test(x.textContent)) x.classList.add('lyltr-f'); });
+  }
+  let q = 0; const all = () => { if (q) return; q = requestAnimationFrame(() => { q = 0; document.querySelectorAll(SEL.join(',')).forEach(run); const sc = document.querySelector('main .screen.on'); if (sc) ltr(sc); }); };
+  new MutationObserver(all).observe(document.querySelector('main') || document.body, {childList: true, subtree: true, attributes: true, attributeFilter: ['class']}); all();
+  return {SEL, all, run};
+})();
 </script>
 </body>
 </html>
