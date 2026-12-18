@@ -826,6 +826,116 @@ main{padding-top:12px!important}
 .ft-in{font-size:14px!important}
 #s-plan .lnote,#s-goal .lnote,#s-stats .lnote,#s-support .lnote{font-size:12px!important}
 </style>
+<style id="ly-v3">
+/* واژه‌آموزی: سه دکمه‌ی جدا با قاب و سایه، لمس سریع */
+button,a,[data-lrn],[data-go]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#s-learn .lrow{gap:12px!important;margin:14px 4px 4px!important;grid-template-columns:1fr 1.25fr 1fr!important}
+#s-learn .lrow .lbtn{min-height:46px!important;height:46px!important;background:#fff!important;color:#172042!important;border:1.5px solid #C9D5F0!important;border-radius:15px!important;box-shadow:0 4px 0 #DCE4F7,0 8px 16px -8px rgba(23,32,66,.35)!important;font-size:14.5px!important;font-weight:800;transition:transform .08s,box-shadow .08s}
+#s-learn .lrow .lbtn[data-lrn="next"]{border-color:#2563C9!important;color:#2563C9!important;box-shadow:0 4px 0 #C9D9F7,0 8px 16px -8px rgba(37,99,201,.5)!important}
+#s-learn .lrow .lbtn:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #DCE4F7,0 3px 8px -6px rgba(23,32,66,.35)!important}
+#s-learn .lrow .lbtn:disabled{opacity:.45;box-shadow:none!important}
+#s-learn .lbtn.main:active,#s-learn .rmbox:active{transform:translateY(2px)}
+/* واژه‌آموزی: کارت با ارتفاع ثابت تا دکمه‌ها همیشه یک جا بمانند */
+#s-learn .lcard{display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;margin-bottom:0!important}
+#s-learn .lcard .llink{margin-top:auto!important;align-self:flex-start}
+#s-learn .lcard .lex{margin-bottom:8px!important}
+#s-learn .word{word-break:normal;overflow-wrap:anywhere}
+#s-learn .lmean{font-size:19px!important}
+#s-learn .ipa{font-size:12.5px!important}
+#s-learn .lex p.de{font-size:15px!important}
+#s-learn .lex p.fa{font-size:13px!important}
+.page .word{overflow-wrap:anywhere}
+/* واژه‌آموزی: مفرد و جمع در دو خط، معنی کوچک‌تر، جداکننده‌ی پررنگ‌تر، سطح‌ها ثابت با قاب */
+#s-learn .lart{margin:2px 0 6px!important;font-size:inherit!important;color:inherit!important}
+#s-learn .lart p{margin:0!important;line-height:1.55!important}
+#s-learn .lsg{font-size:17px!important;color:#3B4668!important;font-weight:600}
+#s-learn .lpl{font-size:14px!important;color:#5B6585!important;direction:ltr;text-align:left;margin-top:2px!important}
+#s-learn .lpl-k{margin-right:4px}
+#s-learn .lpl .de{font-weight:600;color:#3B4668}
+#s-learn .lpl-k{color:#0E9C8A;font-weight:800;font-size:13px}
+#s-learn .lpl-n{display:inline-block;background:#E6F6F3;color:#0B7E70;border-radius:10px;padding:1px 10px;font-size:12.5px;font-weight:700}
+#s-learn .lmean{font-size:17px!important}
+#s-learn .lex{border-top:2px dashed #9DB3E6!important;padding-top:10px!important;margin-top:4px!important}
+main{padding-top:6px!important}
+#s-learn .lpills{position:sticky;top:var(--lyhh,120px);z-index:12;background:#fff;border:1.5px solid #C9D5F0;border-radius:18px;padding:6px!important;gap:6px!important;margin:0 0 8px!important;box-shadow:0 6px 14px -10px rgba(23,32,66,.45)}
+#s-learn .lp{padding:8px 0!important;border-radius:12px!important}
+#s-learn .lp b{font-size:15px!important}
+#s-learn .lprog{margin:0 4px 10px!important}
+/* برگه‌ی واژه: جدول شکل‌ها؛ شکل صرف‌شده سمت راست، توضیح زمان در ستونی ثابت سمت چپ */
+.forms{padding:6px 14px!important}
+.forms div{display:grid!important;grid-template-columns:minmax(0,1fr) 112px;column-gap:12px;align-items:center!important;padding:7px 0!important;border-bottom:1px solid #E3EAF8!important}
+.forms div:last-child{border-bottom:0!important}
+.forms dd{grid-column:1;grid-row:1;margin:0;text-align:right!important;font-size:17px!important}
+.forms dd.de{direction:ltr}
+.forms dt{grid-column:2;grid-row:1;text-align:left!important;white-space:normal!important;font-size:12.5px!important;line-height:1.45;color:#6B7594!important}
+/* ورب‌دونی: چهار شکل اصلی در یک خط؛ توضیح داخل پرانتز در معنی‌ها کوچک‌تر */
+.vd-stamm{gap:5px!important}
+.vd-stamm div{padding:5px 3px!important}
+.vd-stamm small{font-size:10.5px!important;white-space:nowrap}
+.vd-stamm b{font-size:14px!important;white-space:nowrap;overflow-wrap:normal!important;overflow:hidden}
+.pn{font-size:.78em;color:#6B7594;font-weight:500}
+/* لایتنر: برگه‌ی فشرده مثل واژه‌آموزی، با کشیدن انگشت به واژه‌ی بعد/قبل */
+.lbsheet .lcard{display:flex;flex-direction:column;overflow-y:auto;padding:12px 14px!important;margin:0!important}
+.lbsheet .lcard .row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:2px}
+.lbsheet .chip{font-size:11.5px!important;padding:1px 8px!important}
+.lbsheet .word{font-size:32px;line-height:1.25!important;margin:0!important;overflow-wrap:anywhere}
+.lbsheet .say{width:38px!important;height:38px!important}
+.lbsheet .ipa{font-size:12.5px!important;margin:0 0 4px!important}
+.lbsheet .lart p{margin:0!important;line-height:1.55!important}
+.lbsheet .lsg{font-size:17px!important;color:#3B4668!important;font-weight:600}
+.lbsheet .lpl{font-size:14px!important;color:#5B6585!important;direction:ltr;text-align:left;margin-top:2px!important}
+.lbsheet .lpl .de{font-weight:600;color:#3B4668}.lbsheet .lpl-k{color:#0E9C8A;font-weight:800;font-size:13px;margin-right:4px}
+.lbsheet .lpl-n{display:inline-block;background:#E6F6F3;color:#0B7E70;border-radius:10px;padding:1px 10px;font-size:12.5px;font-weight:700}
+.lbsheet .lmean{font-size:17px!important;font-weight:800;line-height:1.5!important;margin:6px 0 8px!important;text-align:right}
+.lbsheet .lex{border-top:2px dashed #9DB3E6;padding-top:10px;margin:4px 0 8px}
+.lbsheet .lex p.de{font-size:15px!important;line-height:1.6!important;font-weight:600}
+.lbsheet .lex p.fa{font-size:13px!important;line-height:1.7!important;color:var(--soft)}
+.lbsheet .llink{margin-top:auto!important;align-self:flex-start;font-size:12.5px!important;padding:2px 10px!important}
+.lbsheet .lbpager{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:center;margin:8px 4px 6px;direction:ltr}
+.lbsheet .lbpager button{height:46px;background:#fff!important;color:#172042!important;border:1.5px solid #C9D5F0!important;border-radius:15px!important;box-shadow:0 4px 0 #DCE4F7,0 8px 16px -8px rgba(23,32,66,.35);font-weight:800;font-size:14.5px;touch-action:manipulation}
+.lbsheet .lbpager button[data-lb="snext"]{border-color:#2563C9!important;color:#2563C9!important}
+.lbsheet .lbpager button:active:not(:disabled){transform:translateY(3px);box-shadow:0 1px 0 #DCE4F7}
+.lbsheet .lbpager button:disabled{opacity:.45;box-shadow:none}
+.lbsheet .lbpager span{font-size:13px;color:#5B6585}
+.lbsheet .grade{margin-top:8px!important}
+.lbsheet .grade button{min-height:48px}
+.lbsheet .rmbox{min-height:44px;font-size:13.5px!important;padding:8px 0!important;margin-top:10px!important;border-radius:14px!important}
+.lbsheet.sw-l .lcard{animation:lysl .18s ease-out}.lbsheet.sw-r .lcard{animation:lysr .18s ease-out}
+@keyframes lysl{from{transform:translateX(-40px);opacity:.3}}@keyframes lysr{from{transform:translateX(40px);opacity:.3}}
+.lbhint{font-size:11.5px;color:#8A93B0;text-align:center;margin:6px 0 0}
+.lbsheet .lbnone{padding:6px!important;font-size:13px!important}
+/* برگه‌ی واژه (لغت‌نامه): فونت‌های کوچک‌تر تا دکمه‌ی لایتنر زودتر برسد */
+#s-entry .page{padding:14px 14px 16px!important}
+#s-entry .page .word{font-size:30px}
+#s-entry .page .ipa{font-size:14px!important}
+#s-entry .page .row .chip{font-size:12px!important}
+#s-entry .sense{margin-top:12px!important}
+#s-entry .sense h3{font-size:18px!important;line-height:1.6;gap:6px!important}
+#s-entry .sense h3 .chip{font-size:11.5px!important}
+#s-entry .ex{margin-top:8px!important;padding-top:6px!important}
+#s-entry .ex .de,#s-entry .ex p.de{font-size:15.5px!important;line-height:1.6!important}
+#s-entry .ex .fa,#s-entry .ex p.fa{font-size:14px!important;line-height:1.75!important}
+#s-entry .ex .row .chip{font-size:11.5px!important}
+#s-entry .rel h4,#s-entry .gram h3,#s-entry .coll h3,#s-entry .usehd{font-size:15px!important;margin-top:14px!important}
+#s-entry .rel p,#s-entry .nt,#s-entry .gram p,#s-entry .cl p{font-size:14.5px!important;line-height:1.7!important}
+#s-entry .cl b{font-size:15px!important}
+#s-entry .conj table{font-size:15px!important}
+#s-entry .conjt{font-size:14px!important}
+#s-entry .add{font-size:17px!important;padding:11px!important;margin-top:12px!important}
+#s-entry .vdgo{font-size:14px!important}
+/* دکمه‌ی بازگشت بالای صفحه: قاب سفید با سایه، بزرگ‌تر و راحت برای لمس */
+#back{background:#fff!important;color:#2459D6!important;border:0!important;border-radius:14px!important;min-height:40px;padding:6px 16px!important;font-weight:800!important;font-size:14.5px!important;box-shadow:0 4px 0 rgba(10,30,90,.28),0 8px 16px -8px rgba(10,30,90,.6)!important;touch-action:manipulation;-webkit-tap-highlight-color:transparent;position:relative}
+#back::after{content:"";position:absolute;inset:-8px}
+#back:active{transform:translateY(3px);box-shadow:0 1px 0 rgba(10,30,90,.28)!important}
+/* صفحه‌ی اصلی: بدون فاصله‌ی خالی بالا؛ شعار کنار لوگو در هدر */
+#strip:empty{display:none!important}
+body.home main{padding-top:12px!important}
+header.bar{position:fixed}
+.lytag{position:absolute;left:18px;top:calc(14px + env(safe-area-inset-top,0px));height:44px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#fff;pointer-events:none;text-align:left;line-height:1.35}
+.lytag b{font-size:14px;font-weight:900;letter-spacing:-.1px}
+.lytag small{font-size:11px;opacity:.85;font-weight:500}
+@media (max-width:340px){.lytag{display:none}}
+</style>
 </head>
 <body>
 <header class="bar"><h1 id="ttl"></h1><div class="subbar" id="subbar" hidden><button class="back" id="back" aria-label="بازگشت">› داشبورد</button><h2 id="ttl2"></h2><span class="sp"></span></div></header>
@@ -1042,7 +1152,7 @@ const VD = (() => {
     ${r.auxAlt ? `<div class="vd-seg" id="vd-aux"><button data-a="0" class="${!S.auxAlt ? 'on' : ''}">Perfekt با ${r.aux}</button><button data-a="1" class="${S.auxAlt ? 'on' : ''}">با ${r.auxAlt}</button></div>${r.auxNote ? `<div class="vd-note">${faTxt(r.auxNote)}</div>` : ''}` : ''}
     ${r.note ? `<div class="vd-note">${faTxt(r.note)}</div>` : ''}
     ${r.optSich ? '<div class="vd-note">این فعل هم بدون sich و هم با sich به‌کار می‌رود؛ جدول بدون sich است.</div>' : ''}
-    <h3>معنی‌ها</h3>${r.fa.map(m => `<div>• ${faTxt(m)}</div>`).join('')}
+    <h3>معنی‌ها</h3>${r.fa.map(m => `<div class="vd-m">• ${faTxt(m)}</div>`).join('')}
     ${(r.ex || []).map(e => `<div class="vd-ex"><div class="de">${esc(e[0])}</div><div class="vd-soft">${faTxt(e[1])}</div></div>`).join('')}
     ${r.entry ? `<button class="vd-link" data-entry="${r.entry}">برگه‌ی کامل در لغت‌نامه ←</button>` : ''}</div>`;
     /* ساختار */
@@ -1129,9 +1239,11 @@ const VD = (() => {
     el.querySelectorAll('[data-fam]').forEach(b => b.onclick = () => go({v: 'verbdoni', fam: b.dataset.fam}));
     el.querySelectorAll('[data-entry]').forEach(b => b.onclick = () => go({v: 'entry', id: b.dataset.entry}));
     el.querySelectorAll('[data-ex]').forEach(b => b.onclick = () => { const v = DATA.verbs.find(x => x.de === b.dataset.ex); if (v) go({v: 'verbdoni', vid: v.id}); });
-    el.querySelectorAll('#vd-moods button').forEach(b => b.onclick = () => { S.mood = b.dataset.m; open(s); });
-    el.querySelectorAll('#vd-clause button').forEach(b => b.onclick = () => { S.sub = b.dataset.c === '1'; open(s); });
-    el.querySelectorAll('#vd-aux button').forEach(b => b.onclick = () => { S.auxAlt = b.dataset.a === '1'; open(s); });
+    /* با تغییر حالت/جمله، صفحه همان‌جا بماند و به بالا نپرد */
+    const stay = async (sel, fn) => { const a = el.querySelector(sel), y0 = a ? a.getBoundingClientRect().top : null; fn(); await open(s); const b = el.querySelector(sel); if (b && y0 != null) { const st = document.documentElement.style.scrollBehavior; document.documentElement.style.scrollBehavior = 'auto'; window.scrollBy(0, b.getBoundingClientRect().top - y0); document.documentElement.style.scrollBehavior = st; } };
+    el.querySelectorAll('#vd-moods button').forEach(b => b.onclick = () => stay('#vd-moods', () => { S.mood = b.dataset.m; }));
+    el.querySelectorAll('#vd-clause button').forEach(b => b.onclick = () => stay('#vd-clause', () => { S.sub = b.dataset.c === '1'; }));
+    el.querySelectorAll('#vd-aux button').forEach(b => b.onclick = () => stay('#vd-aux', () => { S.auxAlt = b.dataset.a === '1'; }));
   }
   async function byEntry(id) { await load(); const v = DATA.verbs.find(x => x.entry === id || x.id === id); return v ? v.id : null; }
   return {open, byEntry, _test: {sentence, imperative, SPEC, ctx, search, load: d => { DATA = d; DATA.verbs.forEach(v => { BYID[v.id] = v; (ROOTS[v.root] = ROOTS[v.root] || []).push(v); }); }, txt}};
@@ -1251,7 +1363,7 @@ const Store = {
 };
 /* نسخه‌ی آزمایشی: با هر ساخت تازه، همه‌ی آمار و پیشرفت صفر می‌شود.
    پیش از انتشار نهایی RESET_ON_NEW_BUILD را false کن. */
-const BUILD_ID = '2026-12-18-mobile2', RESET_ON_NEW_BUILD = false;
+const BUILD_ID = '2026-12-18-mobile3', RESET_ON_NEW_BUILD = false;
 try {
   if (RESET_ON_NEW_BUILD && localStorage.getItem('dl_build') !== BUILD_ID) {
     const ks = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('dl_')) ks.push(k); }
@@ -1403,7 +1515,7 @@ function show(id, title) {
   SCREENS.forEach(s => $('#s-' + s).classList.toggle('on', s === id));
   $('#ttl').innerHTML = BRAND;
   $('#subbar').hidden = id === 'home';
-  if (id !== 'home') { $('#ttl2').textContent = title || ''; $('#back').textContent = (id === 'entry' || id === 'lesson') ? '› بازگشت' : '› داشبورد'; }
+  if (id !== 'home') { $('#ttl2').textContent = title || ''; $('#back').textContent = (id === 'entry' || id === 'lesson') ? '› بازگشت' : '› خانه'; }
   document.body.classList.toggle('home', id === 'home');
   if (id === 'home' && typeof renderToday === 'function') { try { renderStrip(); renderToday(); renderStart(); } catch (e) {} }
   window.scrollTo(0, 0);
@@ -1414,7 +1526,7 @@ function show(id, title) {
 }
 async function draw(s) {
   closePop();
-  if (s.v === 'entry') await entry(s.id);
+  if (s.v === 'entry') await entry(s.id, s.lbc);
   else if (s.v === 'leitner') await leitner();
   else if (s.v === 'dict') dict(s.lv, s.p, s.pt);
   else if (s.v === 'fav') favs();
@@ -1428,10 +1540,19 @@ async function draw(s) {
   else show('home');
 }
 let stack = [{v: 'home'}], histOK = true;
-function go(s) { LRN.hold(s.v === 'entry' && $('#s-learn').classList.contains('on')); stack.push(s); try { history.pushState(s, ''); } catch (e) { histOK = false; } draw(s); }
+const LY_TOP = ['learn', 'dict', 'verbdoni', 'box', 'leitner', 'fav', 'packs', 'gram', 'path', 'plan', 'goal', 'stats', 'support', 'read'];
+function lyClearQ() { const q = document.getElementById('q'); if (q && q.value) { q.value = ''; q.dispatchEvent(new Event('input', {bubbles: true})); } }
+function go(s) { LRN.hold(s.v === 'entry' && $('#s-learn').classList.contains('on'));
+  /* مسیر سلسله‌مراتبی: رفتن به هر بخش اصلی، مسیر قبلی را پاک می‌کند؛ پس با «برگشت» فقط به خانه برمی‌گردیم */
+  const top = stack[stack.length - 1];
+  if (s.v === 'home') stack.length = 1;
+  else if (LY_TOP.includes(s.v) && !s.vid && !s.fam && !s.k && !(top && top.v === s.v)) stack.length = 1;
+  else if (s.v === 'entry' && top && top.v === 'entry' && !top.lbc && !s.lbc) stack.pop();
+  if (s.v === 'home') { draw(stack[0]); try { history.replaceState(stack[0], ''); } catch (e) {} return; }
+  stack.push(s); try { history.pushState(s, ''); } catch (e) { histOK = false; } draw(s); }
 function repl(s) { stack[stack.length - 1] = s; try { history.replaceState(s, ''); } catch (e) {} }
-function backNav() { if (histOK) history.back(); else if (stack.length > 1) { stack.pop(); draw(stack[stack.length - 1]); } }
-addEventListener('popstate', () => { if (stack.length > 1) stack.pop(); draw(stack[stack.length - 1]); });
+function backNav() { if (stack.length > 1) { stack.pop(); if (stack.length === 1) lyClearQ(); draw(stack[stack.length - 1]); try { history.replaceState(stack[stack.length - 1], ''); } catch (e) {} } }
+addEventListener('popstate', () => { if (stack.length > 1) stack.pop(); if (stack.length === 1) lyClearQ(); draw(stack[stack.length - 1]); });
 
 /* ---------- علاقه‌مندی‌ها (قلب) ---------- */
 let fav = Store.get('dl_fav', {});
@@ -1688,10 +1809,17 @@ function relId(x, self) {
   const k = RELMAP.st(x), id = RELMAP.get(k) || RELMAP.get(RELMAP.f1(k));
   return id && id !== self ? id : '';
 }
-async function entry(id) {
-  if (typeof LB !== 'undefined' && LB) LB.entering();
+function lyArt(e) { const f = e.forms || []; if (e.pos !== 'noun' || !f.length) return ''; return (() => {
+        const isPl = x => /^جمع/.test(x[0]), isFa = t => /[\u0600-\u06FF]/.test(t);
+        const sg = f.filter(x => !isPl(x) && !/^نکته/.test(x[0])).map(x => x[1]);
+        const pl = f.filter(isPl).map(x => { let t = String(x[1]).replace(/\s*\(pl\.?\)/g, '').trim(); if (/^\(?(فقط جمع|همیشه جمع)\)?$/.test(t)) t = 'فقط حالت جمع دارد'; return isFa(t) && !/^(die|der|das)\s/.test(t) ? `<span class="fa lpl-n">${t}</span>` : `<span class="fa lpl-k">جمع:</span> <span class="de">${t}</span>`; });
+        return `<div class="lart">${sg.length ? `<p class="de lsg">${sg.join(' · ')}</p>` : ''}${pl.map(x => `<p class="lpl">${x}</p>`).join('')}</div>`;
+      })(); }
+async function entry(id, lbc) {
+  if (typeof LB !== 'undefined' && LB) LB.entering(lbc);
   let e;
   try { e = await getEntry(id); } catch (x) { e = null; }
+  if (e && lbc && LB.ctxHas(id)) { $('#s-entry').innerHTML = LB.card(e); show('entry', 'جعبه لایتنر'); return; }
   $('#s-entry').innerHTML = e ? entryHTML(e) : '<div class="empty">این واژه پیدا نشد.</div>';
   show('entry', 'لغت نامه');
 }
@@ -1866,11 +1994,19 @@ var LB = (() => {
   async function sheet() {
     const id = ctx.ids[ctx.i]; let e = null; try { e = await getEntry(id); } catch (x) {}
     if (!e) return roomView(ctx.h, ctx.r);
-    $('#s-entry').innerHTML = entryHTML(e); show('entry', 'جعبه لایتنر'); window.scrollTo(0, 0);
+    $('#s-entry').innerHTML = card(e); show('entry', 'جعبه لایتنر'); window.scrollTo(0, 0);
+    try { repl({v: 'entry', id, lbc: 1}); } catch (x) {}
+  }
+  function card(e) {
+    const id = e.id, m = e.meanings[0], x = m.ex[0], lv = (INDEX.find(r => r[0] === id) || [])[5] || '';
+    return `<div class="lbsheet"><article class="lcard"><div class="row"><span class="chip pos">${e.posLabel || POSFA[e.pos]}</span>${lv ? `<span class="chip lvl">${lv}</span>` : ''}<span class="chip pos fa">${BOXN[ctx.h - 1]} · اتاق ${fa(ctx.r)}</span><button class="heart sm" style="margin-inline-start:auto" data-fav="${id}" aria-pressed="${fav[id] ? 'true' : 'false'}" aria-label="علاقه‌مندی">${HEART}</button></div>
+      ${SAY.row(e.de, e.pos === 'noun' ? gcl(id) : '')}<p class="ipa de">${nwIpa(e.ipa)}</p>${lyArt(e)}
+      <p class="lmean fa">${lt(m.fa)}</p>${x ? `<div class="lex"><p class="de">${wrap(x.de)}</p><p class="fa">${lt(x.fa)}</p></div>` : ''}
+      <button class="llink" data-lb="full">برگه‌ی کامل واژه ›</button></article>${ctx.ids.length > 1 ? '<p class="lbhint fa">برای واژه‌ی بعدی یا قبلی، کارت را به چپ یا راست بکش.</p>' : ''}${controls(id)}</div>`;
   }
   function controls(id) {
     const n = ctx.ids.length, due = isDue(id);
-    const nav = n > 1 ? `<div class="lbpager"><button data-lb="sprev" ${ctx.i ? '' : 'disabled'}>قبلی ‹</button><span class="fa">${fa(ctx.i + 1)} از ${fa(n)}</span><button data-lb="snext" ${ctx.i < n - 1 ? '' : 'disabled'}>› بعدی</button></div>` : '';
+    const nav = n > 1 ? `<div class="lbpager"><button data-lb="sprev" ${ctx.i ? '' : 'disabled'}>‹ قبلی</button><span class="fa">${fa(ctx.i + 1)} از ${fa(n)}</span><button data-lb="snext" ${ctx.i < n - 1 ? '' : 'disabled'}>بعدی ›</button></div>` : '';
     const grade = due ? `<div class="grade"><button class="g-no" data-lb="sans" data-v="0">هنوز نه</button><button class="g-yes" data-lb="sans" data-v="1">بلد بودم</button></div>` : `<div class="lbnone fa">${(() => { const k = st.w[id].due - st.day; return k <= 1 ? 'نوبت مرور این واژه فردا است.' : 'نوبت مرور این واژه ' + fa(k) + ' روز دیگر است.'; })()}</div>`;
     return `${nav}${grade}<button class="rmbox" data-lb="srm">خارج کردن از جعبه لایتنر</button>`;
   }
@@ -1892,7 +2028,8 @@ var LB = (() => {
     else if (a === 'flip') { flipped = !flipped; session(); }
     else if (a === 'ans') answer(d.v === '1');
     else if (a === 'rmcur') { const id = q[qi]; delete box[id]; delete st.w[id]; save(); qi++; flipped = false; toast('از جعبه لایتنر خارج شد'); session(); }
-    else if (a === 'sheet') { ctx.i = +d.i; keep = true; go({v: 'entry', id: ctx.ids[ctx.i]}); }
+    else if (a === 'sheet') { ctx.i = +d.i; keep = true; go({v: 'entry', id: ctx.ids[ctx.i], lbc: 1}); }
+    else if (a === 'full') { keep = true; go({v: 'entry', id: ctx.ids[ctx.i]}); }
     else if (a === 'snext') { ctx.i++; sheet(); }
     else if (a === 'sprev') { ctx.i--; sheet(); }
     else if (a === 'sans') { const i = ctx.i; apply(ctx.ids[i], d.v === '1'); after(i); }
@@ -1901,7 +2038,9 @@ var LB = (() => {
   }
   return {
     open() { sync(); show('leitner', 'جعبه لایتنر'); if (view.v === 'room' && ctx && ctx.ids.length) roomView(view.h, view.r); else if (view.v === 'house') houseView(view.h); else main(); },
-    entering() { if (keep) keep = false; else ctx = null; },
+    entering(lbc) { if (keep || lbc) keep = false; else ctx = null; },
+    card,
+    swipe(dir) { if (!ctx) return; const n = ctx.ids.length; const j = ctx.i + dir; if (j < 0 || j >= n) return; ctx.i = j; sheet(); },
     ctxHas(id) { return !!ctx && ctx.ids[ctx.i] === id && !!box[id]; },
     controls,
     act,
@@ -1956,7 +2095,7 @@ const LRN = (() => {
       let e = null; try { e = await getEntry(cur); } catch (x) {}
       if (!e) { st.seen[cur] = 1; save(); cur = nextId(lv); return render(); }
       const m = e.meanings[0], x = m.ex[0], f = e.forms || [];
-      const art = e.pos === 'noun' && f.length ? `<p class="de lart">${f[0][1]}${f[1] ? ' · ' + f[1][1] : ''}</p>` : '';
+      const art = lyArt(e);
       const inBox = !!box[e.id];
       if (!st.seen[cur]) { st.seen[cur] = 1; } ACT.learn(cur); st.cur[lv] = cur; save();
       body = `<article class="lcard"><div class="row"><span class="chip pos">${e.posLabel || POSFA[e.pos]}</span><span class="chip lvl">${(INDEX.find(r => r[0] === e.id) || [])[5] || ''}</span>${e.verb ? `<span class="chip pos fa">${e.verb.sep}</span>` : ''}<button class="heart sm" style="margin-inline-start:auto" data-fav="${e.id}" aria-pressed="${fav[e.id] ? 'true' : 'false'}" aria-label="${fav[e.id] ? 'حذف از علاقه‌مندی‌ها' : 'افزودن به علاقه‌مندی‌ها'}">${HEART}</button></div>
@@ -19207,7 +19346,7 @@ const PACKS = (() => {
   const shuf = a => a.slice().sort(() => Math.random() - 0.5);
   function list() {
     $('#s-packs').innerHTML = `<p class="fa pkintro">واژه‌ها را بر اساس موضوع بیاموزید. هر بسته یک تمرین کوتاه دارد و می‌توانید همه‌ی واژه‌های آن را یک‌جا به جعبه‌ی لایتنر بیفزایید.</p><div class="pkgrid">${PACK_DATA.map(p => { const n = inBox(p), pc = Math.round(100 * n / p.ids.length); return `<button class="pkc" data-pk="open" data-k="${p.k}"><span class="pki">${p.ic}</span><b class="fa">${p.t}</b><small class="de">${p.de}</small>${n ? `<small class="fa">${faN(n)} در جعبه</small>` : ''}<span class="pkbar"><span style="width:${pc}%"></span></span></button>`; }).join('')}</div>`;
-    show('packs', 'بسته‌های موضوعی'); $('#back').textContent = '› داشبورد';
+    show('packs', 'بسته‌های موضوعی'); $('#back').textContent = '› خانه';
   }
   function detail(k) {
     const p = P(k); if (!p) return list();
@@ -19428,13 +19567,87 @@ document.addEventListener('resume', () => { if (lyHiddenAt && Date.now() - lyHid
   /* دکمه‌ی برگشت گوشی اندروید: یک قدم به عقب؛ در صفحه‌ی اصلی، برنامه کوچک می‌شود */
   const AP = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App;
   if (AP) AP.addListener('backButton', () => {
-    const a = document.activeElement; if (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) { a.blur(); return; }
+    const a = document.activeElement, q = document.getElementById('q');
+    if (stack.length === 1 && q && q.value) { lyClearQ(); q.blur(); window.scrollTo(0, 0); return; }
+    if (a && /INPUT|TEXTAREA|SELECT/.test(a.tagName)) a.blur();
     if (stack.length > 1) backNav(); else AP.minimizeApp();
   });
   /* دکمه‌ی «شروع دوباره» بالای توضیح */
   const L = document.getElementById('s-learn');
   if (L) new MutationObserver(() => { const r = L.querySelector('.rmbox[data-lrn="reset"]'), n = L.querySelector(':scope > .lnote'); if (r && n && r.nextElementSibling !== n) n.before(r); }).observe(L, {childList: true});
 })();
+</script>
+<script>
+/* عبارت‌های بلند: اندازه‌ی واژه کوچک می‌شود تا حداکثر دو خط شود؛ کارت واژه‌آموزی ارتفاع ثابت دارد */
+(function () {
+  const fit = (el, max, min, lines) => {
+    if (!el) return; el.style.setProperty('font-size', max + 'px', 'important');
+    let f = max; const lh = () => parseFloat(getComputedStyle(el).lineHeight) || f * 1.25;
+    while (f > min && el.scrollHeight > lh() * lines + 2) { f -= 1; el.style.setProperty('font-size', f + 'px', 'important'); }
+  };
+  const fixLearn = () => {
+    const L = document.getElementById('s-learn'); if (!L || !L.classList.contains('on')) return;
+    const c = L.querySelector('.lcard'); if (!c) return;
+    c.querySelectorAll('.word').forEach(w => { w.style.setProperty('font-size', '32px', 'important'); fit(w, 32, 17, 2); });
+    fit(c.querySelector('.lmean'), 17, 13, 2);
+    if (c.classList.contains('done')) { c.style.height = ''; return; }
+    const top = c.getBoundingClientRect().top + window.scrollY;
+    const dk = document.querySelector('.dock'), dr = dk && dk.getBoundingClientRect();
+    const dockTop = dr && dr.height > 20 ? dr.top : window.innerHeight - 90;
+    const h = Math.max(200, Math.min(460, dockTop - 10 - (top - window.scrollY) - 196));
+    c.style.height = h + 'px'; c.style.minHeight = h + 'px';
+  };
+  const fixEntry = () => document.querySelectorAll('#s-entry .page .word').forEach(w => fit(w, parseFloat(getComputedStyle(w).fontSize) > 30 ? 34 : parseFloat(getComputedStyle(w).fontSize), 18, 2));
+  const once = () => { fixLearn(); fixEntry(); };
+  const run = () => { requestAnimationFrame(once); setTimeout(once, 250); };
+  ['s-learn', 's-entry'].forEach(id => { const el = document.getElementById(id); if (el) new MutationObserver(run).observe(el, {childList: true}); });
+  addEventListener('resize', run);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(run);
+})();
+</script>
+<script>
+/* پرانتزهای توضیحی در معنی‌ها کوچک‌تر؛ شکل‌های ورب‌دونی در یک خط */
+(function () {
+  const SEL = '.sense > h3 > .fa, #s-learn .lmean, .vd-m, .res span.fa';
+  const wrap = el => {
+    if (el.dataset.pn) return; el.dataset.pn = 1;
+    const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), ns = []; let n; while ((n = w.nextNode())) if (/\([^()]*[\u0600-\u06FF][^()]*\)/.test(n.nodeValue)) ns.push(n);
+    ns.forEach(t => { const f = document.createDocumentFragment(); let last = 0; const v = t.nodeValue; v.replace(/\([^()]*[\u0600-\u06FF][^()]*\)/g, (m, i) => { f.append(v.slice(last, i)); const sp = document.createElement('span'); sp.className = 'pn'; sp.textContent = m; f.append(sp); last = i + m.length; }); f.append(v.slice(last)); t.replaceWith(f); });
+  };
+  const fitStamm = () => document.querySelectorAll('.vd-stamm b').forEach(b => { b.style.fontSize = ''; let f = parseFloat(getComputedStyle(b).fontSize); while (f > 9 && b.scrollWidth > b.clientWidth + 1) { f -= .5; b.style.setProperty('font-size', f + 'px', 'important'); } });
+  let q = 0; const run = () => { if (q) return; q = requestAnimationFrame(() => { q = 0; document.querySelectorAll(SEL).forEach(wrap); fitStamm(); }); };
+  new MutationObserver(run).observe(document.querySelector('main') || document.body, {childList: true, subtree: true});
+  addEventListener('resize', run); run();
+})();
+</script>
+<script>
+/* لایتنر: کارت فشرده، ارتفاع ثابت و کشیدن انگشت */
+(function () {
+  const E = document.getElementById('s-entry'); if (!E) return;
+  const fitW = (el, max, min) => { if (!el) return; el.style.setProperty('font-size', max + 'px', 'important'); let f = max; const lh = () => parseFloat(getComputedStyle(el).lineHeight) || f * 1.25; while (f > min && el.scrollHeight > lh() * 2 + 2) { f--; el.style.setProperty('font-size', f + 'px', 'important'); } };
+  const fix = () => {
+    const w = E.querySelector('.lbsheet'); if (!w) return; const c = w.querySelector('.lcard');
+    fitW(c.querySelector('.word'), 32, 17); fitW(c.querySelector('.lmean'), 17, 13);
+    const dk = document.querySelector('.dock'), dr = dk && dk.getBoundingClientRect(), dockTop = dr && dr.height > 20 ? dr.top : innerHeight - 90;
+    const below = w.querySelector('.lbpager') ? 175 : 125;
+    const h = Math.max(200, Math.min(460, dockTop - 10 - c.getBoundingClientRect().top - below));
+    c.style.height = h + 'px'; c.style.minHeight = h + 'px';
+  };
+  const run = () => { requestAnimationFrame(fix); setTimeout(fix, 250); };
+  new MutationObserver(run).observe(E, {childList: true}); addEventListener('resize', run);
+  let x0 = null, y0 = 0;
+  E.addEventListener('touchstart', e => { if (!E.querySelector('.lbsheet')) return; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, {passive: true});
+  E.addEventListener('touchend', e => {
+    if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0; x0 = null;
+    if (Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+    /* کشیدن از چپ به راست = واژه‌ی بعدی؛ از راست به چپ = قبلی */
+    const dir = dx > 0 ? 1 : -1; LB.swipe(dir);
+    setTimeout(() => { const w = E.querySelector('.lbsheet'); if (w) w.classList.add(dir > 0 ? 'sw-r' : 'sw-l'); }, 30);
+  }, {passive: true});
+})();
+</script>
+<script>
+(function () { const H = document.querySelector('header.bar'); if (!H || H.querySelector('.lytag')) return; const t = document.createElement('div'); t.className = 'lytag fa'; t.innerHTML = '<b>یار آموزشی تو</b><small>برای یادگیری زبان آلمانی</small>'; H.appendChild(t); })();
 </script>
 </body>
 </html>
