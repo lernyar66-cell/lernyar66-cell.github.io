@@ -1432,7 +1432,7 @@ const Store = {
 };
 /* نسخه‌ی آزمایشی: با هر ساخت تازه، همه‌ی آمار و پیشرفت صفر می‌شود.
    پیش از انتشار نهایی RESET_ON_NEW_BUILD را false کن. */
-const BUILD_ID = '2026-12-20-mobile6', RESET_ON_NEW_BUILD = false;
+const BUILD_ID = '2026-12-20-mobile7', RESET_ON_NEW_BUILD = false;
 try {
   if (RESET_ON_NEW_BUILD && localStorage.getItem('dl_build') !== BUILD_ID) {
     const ks = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('dl_')) ks.push(k); }
@@ -2022,7 +2022,7 @@ var LB = (() => {
       ? `<div class="lbcount fa">مرور امروز · ${fa(due.length)} واژه${od ? ` <small>(${fa(od)} واژه‌ی عقب‌افتاده)</small>` : ''}</div><button class="lbtn main" data-lb="start">شروع مرور</button>`
       : `<div class="lbnone fa">${ids.length ? `امروز واژه‌ای برای مرور نیست. نوبت مرور بعدی ${nx <= 1 ? 'فردا' : fa(nx) + ' روز دیگر'} است.` : 'جعبه هنوز خالی است. از برگه‌ی یک واژه، «افزودن به جعبه لایتنر» را بزنید.'}</div>`;
     const arch = na ? `<button class="lbtn" data-lb="arch" style="margin-top:10px">واژه‌های بایگانی‌شده (${fa(na)})</button>` : '';
-    out().innerHTML = `<div class="boxes">${houses}</div>${start}${arch}<p class="lnote fa">روز ورود هر واژه به هر خانه، روز صفر است.</p><p class="lnote fa">هر واژه پس از گذشت کامل فاصله‌ی خانه‌ی خود آماده‌ی مرور می‌شود: خانه‌ی اول ۱ روز، دوم ۲ روز، سوم ۴ روز، چهارم ۸ روز و پنجم ۱۶ روز.</p><p class="lnote fa">پاسخ درست، واژه را به خانه‌ی بعد می‌برد و پاسخ نادرست، آن را به خانه‌ی اول برمی‌گرداند.</p>`;
+    out().innerHTML = `<div class="boxes">${houses}</div>${start}${arch}<p class="lnote fa">هر روز یک بار «شروع مرور» را بزنید تا واژه‌هایی که نوبت مرورشان رسیده، نشان داده شوند.</p><p class="lnote fa">هر واژه مدتی در خانه‌ی خود می‌ماند و بعد دوباره برای مرور می‌آید: خانه‌ی اول ۱ روز، خانه‌ی دوم ۲ روز، خانه‌ی سوم ۴ روز، خانه‌ی چهارم ۸ روز و خانه‌ی پنجم ۱۶ روز.</p><p class="lnote fa">برای مثال، واژه‌ای که امروز به خانه‌ی دوم می‌رود، پس‌فردا دوباره برای مرور می‌آید.</p><p class="lnote fa">با «بلد بودم» واژه به خانه‌ی بعدی می‌رود. با «هنوز نه» واژه به خانه‌ی اول برمی‌گردد.</p><p class="lnote fa">واژه‌ای که در خانه‌ی پنجم هم درست پاسخ داده شود، به «واژه‌های بایگانی‌شده» می‌رود.</p><p class="lnote fa">اگر یک روز مرور نکنید، واژه‌ها پاک نمی‌شوند و با برچسب «عقب‌افتاده» منتظر می‌مانند.</p>`;
   }
   function archView() {
     view = {v: 'arch'};
@@ -2556,8 +2556,11 @@ var FEAT = (() => {
   const SUPPORT = {email: 'lernyar66@gmail.com', telegram: 'https://t.me/lernyar66', instagram: 'https://www.instagram.com/lernyar66/'};
   function support() {
     show('support', 'پشتیبانی');
-    const faq = [['چطور واژه‌ای را به جعبه‌ی لایتنر اضافه کنم؟', 'در برگه‌ی هر واژه یا در واژه‌آموزی، دکمه‌ی «افزودن به جعبه لایتنر» را بزن. واژه به خانه‌ی اول می‌رود و فردا برای مرور می‌آید.'],
-      ['فرق «بلد بودم» و «هنوز نه» چیست؟', 'با «بلد بودم» واژه یک خانه بالاتر می‌رود و دیرتر برمی‌گردد. «هنوز نه» یعنی این واژه هنوز جا نیفتاده؛ پس به خانه‌ی اول می‌رود و فردا دوباره می‌بینی‌اش. این اشتباه حساب نمی‌شود، فقط یعنی به تکرار بیشتری نیاز دارد. اگر واژه‌ی خانه‌ی ۵ را بلد باشی، از جعبه خارج می‌شود.'],
+    const faq = [['چطور واژه‌ای را به جعبه‌ی لایتنر اضافه کنم؟', 'در برگه‌ی هر واژه یا در واژه‌آموزی، دکمه‌ی «افزودن به جعبه لایتنر» را بزن. واژه به خانه‌ی اول می‌رود و فردا برای اولین مرور می‌آید.'],
+      ['جعبه‌ی لایتنر چطور کار می‌کند؟', 'جعبه پنج خانه دارد. هر واژه مدتی در خانه‌ی خود می‌ماند و بعد برای مرور می‌آید: خانه‌ی اول ۱ روز، دوم ۲ روز، سوم ۴ روز، چهارم ۸ روز و پنجم ۱۶ روز. هر روز یک بار «شروع مرور» را بزن تا واژه‌هایی که نوبتشان رسیده، نشان داده شوند.'],
+      ['فرق «بلد بودم» و «هنوز نه» چیست؟', 'با «بلد بودم» واژه به خانه‌ی بعدی می‌رود و دیرتر برمی‌گردد. با «هنوز نه» واژه به خانه‌ی اول برمی‌گردد و فردا دوباره می‌آید. این اشتباه حساب نمی‌شود و فقط یعنی واژه به تکرار بیشتری نیاز دارد.'],
+      ['واژه‌ای که خانه‌ی پنجم را تمام کند کجا می‌رود؟', 'به بخش «واژه‌های بایگانی‌شده» می‌رود و دیگر برای مرور نمی‌آید. اگر دوباره آن را به جعبه اضافه کنی، از خانه‌ی اول شروع می‌کند.'],
+      ['اگر یک روز مرور نکنم چه می‌شود؟', 'چیزی پاک نمی‌شود. واژه‌ها با برچسب «عقب‌افتاده» می‌مانند تا دفعه‌ی بعد مرورشان کنی.'],
       ['برنامه‌ی تحصیلی چطور کار می‌کند؟', 'خودت کارها را می‌چینی و هر روز «خواندم» را تیک می‌زنی و مقدارش را می‌نویسی. روی هر روز بزنی، می‌توانی آن روز را هم پر کنی.'],
       ['هدف هفتگی از کجا حساب می‌شود؟', 'هدف‌های خودکار (واژه‌ی تازه، مرور، روزهای مطالعه) از فعالیتت حساب می‌شوند. هدف دلخواه را خودت پر می‌کنی. هفته از شنبه شروع می‌شود.'],
       ['اگر گوشی را عوض کنم چه می‌شود؟', 'پیشرفت روی همین گوشی ذخیره می‌شود. پیش از تعویض، پایین همین صفحه «ذخیره‌ی پشتیبان» را بزن و فایل را به گوشی تازه ببر.'],
@@ -19820,5 +19823,124 @@ window.LYSplit = (function () {
   return {SEL, all, run};
 })();
 </script>
+<style id="ly-fun">
+/* ===== Lernyar «fun» refresh (preview) ===== */
+:root{--sec:#2459D6;--sec2:#1B43AE}
+body[data-scr="dict"]{--sec:#2563EB;--sec2:#1D4ED8}
+body[data-scr="verbdoni"]{--sec:#7C4DFF;--sec2:#5B2FD6}
+body[data-scr="learn"]{--sec:#FF7A3D;--sec2:#E8571A}
+body[data-scr="leitner"]{--sec:#16A36A;--sec2:#0E7F52}
+body[data-scr="fav"]{--sec:#F0457A;--sec2:#C92A5C}
+body[data-scr="packs"]{--sec:#0EA5A4;--sec2:#0B7F7E}
+body[data-scr="gram"],body[data-scr="lesson"]{--sec:#E08A00;--sec2:#B86E00}
+/* background: soft blobs + dots */
+body{background:
+ radial-gradient(circle at 12% 18%,rgba(255,122,89,.07) 0 90px,transparent 91px),
+ radial-gradient(circle at 92% 38%,rgba(245,179,47,.08) 0 120px,transparent 121px),
+ radial-gradient(circle at 18% 78%,rgba(124,77,255,.08) 0 110px,transparent 111px),
+ radial-gradient(circle at 88% 92%,rgba(14,165,164,.10) 0 100px,transparent 101px),
+ radial-gradient(rgba(36,89,214,.10) 1.2px,transparent 1.3px) 0 0/18px 18px,
+ #EEF3FF!important;background-attachment:fixed!important}
+/* header in section colour + wave */
+header.bar{background:linear-gradient(135deg,var(--sec),var(--sec2))!important;transition:background .35s;border-radius:0!important;overflow:visible!important;box-shadow:none!important}
+header.bar::after{content:"";position:absolute;left:0;right:0;bottom:-17px;height:18px;pointer-events:none;
+ background:var(--sec2);
+ -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 18' preserveAspectRatio='none'%3E%3Cpath d='M0 0h400v6c-40 14-80 14-120 4S200-4 160 6 80 20 40 10 0 4 0 4z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;
+ mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 18' preserveAspectRatio='none'%3E%3Cpath d='M0 0h400v6c-40 14-80 14-120 4S200-4 160 6 80 20 40 10 0 4 0 4z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
+header.bar #back{color:var(--sec2)!important}
+/* home tiles: own colour + illustration */
+main{padding-top:12px}
+#s-home .tile{border:0!important;color:#fff!important;min-height:178px!important;padding-bottom:84px!important;position:relative;overflow:hidden!important;box-shadow:0 14px 24px -14px rgba(20,30,70,.55)!important}
+#s-home .tile.wide{padding-left:130px!important;padding-bottom:16px!important;min-height:150px!important}
+#s-home .tile::before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;left:-40px;bottom:-60px;background:rgba(255,255,255,.14)}
+#s-home .tile .ic{display:none!important}
+#s-home .tile .ill{position:absolute;left:10px;bottom:8px;width:76px;height:76px;pointer-events:none;filter:drop-shadow(0 6px 6px rgba(0,0,0,.15))}
+#s-home .tile.wide .ill{width:112px;height:112px;left:12px;bottom:12px}
+#s-home .tile b,#s-home .tile span{color:#fff!important;position:relative}
+#s-home .t-dict{background:linear-gradient(140deg,#3B82F6,#1D4ED8)!important}
+#s-home .t-verb{background:linear-gradient(140deg,#9B7BFF,#6236E0)!important}
+#s-home .t-learn{background:linear-gradient(135deg,#FF9A5C,#F0602A)!important}
+#s-home .t-box{background:linear-gradient(140deg,#2FC489,#0E8F5C)!important}
+#s-home .t-fav{background:linear-gradient(140deg,#FF6E9A,#D9356A)!important}
+#s-home .t-pack{background:linear-gradient(140deg,#22C3C1,#0B8A89)!important}
+#s-home .t-gram{background:linear-gradient(140deg,#FDBA3B,#E08A00)!important}
+#s-home .t-gram b,#s-home .t-gram span{color:#3B2600!important}
+/* mascot greeting */
+.lyhi{display:flex;align-items:center;gap:12px;background:#fff;border-radius:22px;padding:12px 14px;margin:6px 0 12px;box-shadow:0 10px 22px -16px rgba(20,40,90,.6);position:relative;overflow:hidden}
+.lyhi::after{content:"";position:absolute;left:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:#FFF2D6}
+.lyhi .m{width:70px;height:78px;flex:none;position:relative;z-index:1;animation:lyBob 2.6s ease-in-out infinite}
+.lyhi .tx{flex:1;z-index:1}
+.lyhi .tx b{display:block;font-size:18px;color:#14284B}
+.lyhi .tx span{display:block;font-size:14px;color:#51607E;line-height:1.7}
+@keyframes lyBob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
+/* empty states */
+.lyempty{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:18px 12px 6px}
+.lyempty svg{width:170px;height:130px}
+.lyempty b{font-size:18px;color:#14284B}
+#s-fav .empty,#s-leitner .lbnone{text-align:center!important;text-align-last:center!important}
+/* learn card */
+#s-learn .lcard{border-radius:22px!important;position:relative;overflow:hidden}
+#s-learn .lcard::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:linear-gradient(90deg,#FF7A3D,#F5B32F,#FF5C8A)}
+#s-learn .lcard{background:linear-gradient(180deg,#FFF7F1 0,#fff 120px)!important}
+#s-learn .lcard.lyflip{animation:lyFlip .55s cubic-bezier(.3,.7,.3,1)}
+@keyframes lyFlip{0%{transform:perspective(900px) rotateY(-90deg);opacity:.2}100%{transform:perspective(900px) rotateY(0);opacity:1}}
+/* celebration */
+.lycel{position:fixed;inset:0;z-index:99;display:flex;align-items:center;justify-content:center;background:rgba(14,26,60,.45);backdrop-filter:blur(2px)}
+.lycel .card{background:#fff;border-radius:28px;padding:22px 22px 18px;width:min(86vw,340px);text-align:center;position:relative;animation:lyPop .45s cubic-bezier(.2,1.4,.4,1)}
+.lycel .card svg.m{width:120px;height:130px;margin-top:-80px}
+.lycel h3{margin:4px 0 2px;font-size:22px;color:#14284B}
+.lycel p{margin:0 0 12px;font-size:15px;color:#51607E}
+.lycel button{border:0;border-radius:16px;background:linear-gradient(135deg,#FF9A5C,#F0602A);color:#fff;font:inherit;font-size:16px;font-weight:700;padding:10px 26px}
+.lycel .cf{position:fixed;top:-20px;width:10px;height:16px;border-radius:3px;animation:lyFall linear forwards}
+@keyframes lyPop{0%{transform:scale(.6);opacity:0}100%{transform:scale(1);opacity:1}}
+@keyframes lyFall{to{transform:translateY(110vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){.lyhi .m,#s-learn .lcard.lyflip,.lycel .card{animation:none}}
+</style>
+<script id="ly-fun-js">
+(()=>{
+const M=(happy)=>`<svg class="m" viewBox="0 0 100 112" aria-hidden="true">
+<ellipse cx="50" cy="106" rx="26" ry="4" fill="rgba(20,40,90,.15)"/>
+${happy?'<path d="M14 52 2 34M86 52 98 34" stroke="#2459D6" stroke-width="7" stroke-linecap="round"/>':'<path d="M14 60 4 70M86 56 97 42" stroke="#2459D6" stroke-width="7" stroke-linecap="round"/>'}
+<path d="M18 14a10 10 0 0 1 10-10h38l18 18v64a10 10 0 0 1-10 10H28a10 10 0 0 1-10-10z" fill="#fff" stroke="#C9D7F7" stroke-width="2.5"/>
+<path d="M66 4v12a6 6 0 0 0 6 6h12z" fill="#D6E2FF"/>
+<path d="M32 24v30a7 7 0 0 0 7 7h22" fill="none" stroke="#2459D6" stroke-width="7" stroke-linecap="round" opacity=".14"/>
+${happy?'<path d="M34 44q5-7 10 0M56 44q5-7 10 0" fill="none" stroke="#14284B" stroke-width="4" stroke-linecap="round"/>':'<circle cx="39" cy="44" r="5" fill="#14284B"/><circle cx="61" cy="44" r="5" fill="#14284B"/><circle cx="41" cy="42" r="1.6" fill="#fff"/><circle cx="63" cy="42" r="1.6" fill="#fff"/>'}
+<circle cx="31" cy="56" r="5" fill="#F5B32F"/><circle cx="69" cy="56" r="5" fill="#FF7A59"/>
+${happy?'<path d="M40 58q10 12 20 0z" fill="#14284B"/><path d="M44 63q6 4 12 0" fill="#FF7A59"/>':'<path d="M42 58q8 7 16 0" fill="none" stroke="#14284B" stroke-width="3.5" stroke-linecap="round"/>'}
+<path d="M38 96v8M62 96v8" stroke="#2459D6" stroke-width="6" stroke-linecap="round"/></svg>`;
+window.LYMascot=M;
+const ILL={
+dict:`<svg class="ill" viewBox="0 0 90 90"><path d="M8 24q18-8 37 2v52q-19-9-37-2z" fill="#fff"/><path d="M82 24q-18-8-37 2v52q19-9 37-2z" fill="#E3ECFF"/><path d="M45 26v52" stroke="#1D4ED8" stroke-width="2"/><text x="26" y="52" font-family="Noto Sans,Arial" font-weight="800" font-size="17" fill="#1D4ED8" text-anchor="middle">Aa</text><path d="M54 40h20M54 48h20M54 56h14" stroke="#93B4F8" stroke-width="3" stroke-linecap="round"/><circle cx="72" cy="14" r="6" fill="#F5B32F"/><path d="M72 4v4M72 20v4M62 14h4M78 14h4" stroke="#F5B32F" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+verbdoni:`<svg class="ill" viewBox="0 0 90 90"><rect x="10" y="14" width="64" height="16" rx="8" fill="#fff"/><rect x="18" y="38" width="64" height="16" rx="8" fill="#E9E2FF"/><rect x="10" y="62" width="64" height="16" rx="8" fill="#fff"/><circle cx="20" cy="22" r="4" fill="#FF7A59"/><circle cx="28" cy="46" r="4" fill="#F5B32F"/><circle cx="20" cy="70" r="4" fill="#2FC489"/><path d="M32 22h30M40 46h30M32 70h30" stroke="#7C4DFF" stroke-width="3.5" stroke-linecap="round"/><path d="M84 18q8 22-2 44" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/><path d="m76 58 6 6 6-8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>`,
+learn:`<svg class="ill" viewBox="0 0 110 100"><rect x="18" y="20" width="60" height="70" rx="10" fill="#FFD9C2" transform="rotate(-12 48 55)"/><rect x="34" y="14" width="60" height="70" rx="10" fill="#fff" transform="rotate(8 64 49)"/><path d="m66 30 5 10 11 1.6-8 7.8 1.9 11L66 55l-9.9 5.4L58 49.4 50 41.6 61 40z" fill="#F5B32F" transform="rotate(8 64 49)"/><path d="M50 70h28" stroke="#FF7A3D" stroke-width="4" stroke-linecap="round" transform="rotate(8 64 49)"/><circle cx="16" cy="16" r="5" fill="#fff" opacity=".8"/><circle cx="100" cy="20" r="3.5" fill="#fff" opacity=".8"/></svg>`,
+leitner:`<svg class="ill" viewBox="0 0 90 90"><rect x="22" y="12" width="26" height="34" rx="4" fill="#FFF3C7" transform="rotate(-10 35 29)"/><rect x="40" y="8" width="26" height="34" rx="4" fill="#fff" transform="rotate(8 53 25)"/><rect x="31" y="16" width="26" height="34" rx="4" fill="#FFD6E2"/><path d="M10 40h70l-6 40H16z" fill="#fff"/><path d="M10 40h70l-4 10H14z" fill="#D7F5E7"/><path d="M38 60h14" stroke="#0E8F5C" stroke-width="4" stroke-linecap="round"/></svg>`,
+fav:`<svg class="ill" viewBox="0 0 90 90"><path d="M45 78S12 58 8 38C5 24 14 14 26 14c8 0 14 5 19 12 5-7 11-12 19-12 12 0 21 10 18 24-4 20-37 40-37 40z" fill="#fff"/><path d="M45 66S22 52 19 39c-2-8 3-14 10-14 6 0 10 4 16 11 6-7 10-11 16-11 7 0 12 6 10 14-3 13-26 27-26 27z" fill="#FFD3E0"/><path d="M76 8v10M71 13h10" stroke="#F5B32F" stroke-width="3.5" stroke-linecap="round"/><path d="M12 64v8M8 68h8" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>`,
+packs:`<svg class="ill" viewBox="0 0 90 90"><rect x="8" y="10" width="34" height="34" rx="9" fill="#fff"/><rect x="48" y="10" width="34" height="34" rx="9" fill="#FFE7A8"/><rect x="8" y="50" width="34" height="34" rx="9" fill="#FFD3E0"/><rect x="48" y="50" width="34" height="34" rx="9" fill="#fff"/><circle cx="25" cy="27" r="9" fill="#FF7A59"/><path d="M58 34l7-14 7 14z" fill="#E08A00"/><path d="M18 70h14M25 63v14" stroke="#D9356A" stroke-width="4" stroke-linecap="round"/><rect x="57" y="60" width="16" height="14" rx="3" fill="#0EA5A4"/></svg>`,
+gram:`<svg class="ill" viewBox="0 0 90 90"><rect x="14" y="10" width="54" height="72" rx="8" fill="#fff"/><path d="M14 22h-5M14 36h-5M14 50h-5M14 64h-5" stroke="#3B2600" stroke-width="3" stroke-linecap="round"/><path d="M26 28h30M26 40h30M26 52h20" stroke="#F2B544" stroke-width="4" stroke-linecap="round"/><rect x="58" y="30" width="12" height="50" rx="3" fill="#FF7A59" transform="rotate(25 64 55)"/><path d="m53 76 9 4-1-10z" fill="#3B2600" transform="rotate(25 64 55) translate(-4 4)"/></svg>`};
+const KEY={'t-dict':'dict','t-verb':'verbdoni','t-learn':'learn','t-box':'leitner','t-fav':'fav','t-pack':'packs','t-gram':'gram'};
+function tiles(){document.querySelectorAll('#s-home .tile').forEach(t=>{if(t.querySelector('.ill'))return;const k=Object.keys(KEY).find(c=>t.classList.contains(c));if(k)t.insertAdjacentHTML('afterbegin',ILL[KEY[k]])})}
+function greet(){const h=document.getElementById('s-home');if(!h||h.querySelector('.lyhi'))return;const hr=new Date().getHours();
+ const g=hr<11?'صبح بخیر!':hr<16?'روز بخیر!':hr<20?'عصر بخیر!':'شب بخیر!';
+ const el=document.createElement('div');el.className='lyhi';el.innerHTML=M(false)+`<div class="tx"><b>${g}</b><span>من یارِ تو هستم. امروز چند واژه‌ی تازه با هم یاد بگیریم؟</span></div>`;
+ const s=h.querySelector('.search');h.insertBefore(el,s)}
+const EMPTY=`<svg viewBox="0 0 170 130"><ellipse cx="85" cy="120" rx="60" ry="6" fill="rgba(20,40,90,.08)"/><path d="M30 60h110l-10 56H40z" fill="#E3ECFF"/><path d="M30 60h110l-6 14H36z" fill="#C9D7F7"/>
+<g transform="translate(60 6) scale(.52)">${M(false).replace('<svg class="m" viewBox="0 0 100 112" aria-hidden="true">','').replace('</svg>','')}</g>
+<path d="M18 30v8M14 34h8M150 22v10M145 27h10" stroke="#F5B32F" stroke-width="3" stroke-linecap="round"/></svg>`;
+const MB=M(false).replace('<svg class="m" viewBox="0 0 100 112" aria-hidden="true">','').replace('</svg>','');
+const EMPTYF=`<svg viewBox="0 0 170 130"><ellipse cx="85" cy="122" rx="55" ry="5" fill="rgba(20,40,90,.08)"/><path d="M118 104s-26-15-29-30c-2-10 4-17 12-17 6 0 11 4 15 9 4-5 9-9 15-9 8 0 14 7 12 17-3 15-25 30-25 30z" fill="#FFD3E0" stroke="#F0457A" stroke-width="3"/><g transform="translate(22 8) scale(1)">${MB}</g><path d="M150 30v10M145 35h10M20 40v8M16 44h8" stroke="#F5B32F" stroke-width="3" stroke-linecap="round"/></svg>`;
+function empties(){[['#s-fav .empty','جای واژه‌های محبوبت اینجاست',EMPTYF],['#s-leitner .lbnone','جعبه منتظر اولین واژه است',EMPTY]].forEach(([q,t,svg])=>{const e=document.querySelector(q);if(e&&!e.previousElementSibling?.classList?.contains('lyempty')){e.insertAdjacentHTML('beforebegin',`<div class="lyempty">${svg}<b>${t}</b></div>`)}})}
+function scr(){const on=document.querySelector('main .screen.on');const id=on?on.id.slice(2):'home';if(document.body.dataset.scr!==id)document.body.dataset.scr=id}
+let lastCard=null;function flip(){const c=document.querySelector('#s-learn .lcard');if(c&&c!==lastCard){lastCard=c;c.classList.remove('lyflip');void c.offsetWidth;c.classList.add('lyflip')}}
+window.LYCelebrate=(t1,t2)=>{const o=document.createElement('div');o.className='lycel';const C=['#FF7A59','#F5B32F','#2459D6','#2FC489','#F0457A','#7C4DFF'];
+ let cf='';for(let i=0;i<60;i++)cf+=`<i class="cf" style="left:${Math.random()*100}%;background:${C[i%6]};animation-duration:${2+Math.random()*2.5}s;animation-delay:${Math.random()*.8}s;transform:rotate(${Math.random()*360}deg)"></i>`;
+ o.innerHTML=cf+`<div class="card">${M(true)}<h3>${t1||'آفرین! هدف امروز کامل شد 🎉'}</h3><p>${t2||'فردا هم با هم ادامه می‌دهیم.'}</p><button>ادامه</button></div>`;
+ o.addEventListener('click',e=>{if(e.target.tagName==='BUTTON'||e.target===o)o.remove()});document.body.appendChild(o)};
+function cel(){try{if(document.body.dataset.scr!=='learn'||typeof ACT==='undefined')return;const d=new Date(),tk=d.getFullYear()*10000+(d.getMonth()+1)*100+d.getDate();if(localStorage.getItem('dl_cel')==String(tk))return;const n=((ACT.s.d[tk]||{}).l||[]).length;let tgt=10;try{const pp=Store.get('dl_plan',null);const t=pp&&pp.tasks&&pp.tasks.find(x=>x.auto==='new');if(t)tgt=t.n}catch(e){}if(tgt>0&&n>=tgt){localStorage.setItem('dl_cel',String(tk));setTimeout(()=>window.LYCelebrate(),400)}}catch(e){}}
+function run(){scr();tiles();greet();empties();flip();cel()}
+new MutationObserver(run).observe(document.querySelector('main'),{subtree:true,childList:true,attributes:true,attributeFilter:['class']});
+run();
+})();
+</script>
+
 </body>
 </html>
