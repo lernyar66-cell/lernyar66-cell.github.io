@@ -15,22 +15,50 @@ main{padding:16px}h2{font-size:19px;font-weight:900;margin:22px 4px 10px;display
 .ok{background:#E3F7EC}
 footer{text-align:center;font-size:13px;color:#5B6585;padding:20px 16px 30px}
 a{color:#2459D6;font-weight:700}
+
+.dlg{background:#F4F6FB;border:1.5px solid #CBD5EE;border-radius:18px;padding:14px 16px;margin:10px 0 2px;direction:ltr;text-align:left;color:#172042}
+.dlg b{font-size:15.5px;line-height:1.5}.dlg p{font-size:13.5px;line-height:1.6;color:#3B4466}
+.dlg .bt{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin-top:10px}
+.dlg .bt span,.dlg .ln{font-size:13.5px;font-weight:700;color:#5B6585;padding:5px 12px;border-radius:99px;border:1.5px solid transparent}
+.dlg .hit{background:#2459D6;color:#fff!important;box-shadow:0 0 0 4px #FFC93C}
+.dlg .ln{display:inline-block;margin:8px 0 0 4px}
+.dlg .tg{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700;font-size:14.5px}
+.dlg .sw{flex:none;width:46px;height:26px;border-radius:99px;background:#2459D6;box-shadow:0 0 0 4px #FFC93C;position:relative}.dlg .sw:after{content:"";position:absolute;right:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff}
+.cap{font-size:12.5px!important;color:#5B6585!important;margin-top:4px}
+details{background:#fff;border-radius:16px;margin-bottom:8px;box-shadow:0 6px 16px -12px rgba(23,32,66,.45)}
+summary{cursor:pointer;padding:13px 16px;font-weight:800;font-size:15px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}
+summary::-webkit-details-marker{display:none}summary:after{content:"";flex:none;width:9px;height:9px;border:solid #2459D6;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}details[open] summary:after{transform:rotate(225deg)}
+details .in{padding:0 16px 14px;font-size:14.5px;color:#3B4466}details .in p+p{margin-top:8px}details ol{list-style:persian;padding-right:20px;margin:6px 0}details li{margin:4px 0}
+.red{background:#FDE7E7}
+.btn{display:block;text-align:center;background:#2459D6;color:#fff;border-radius:14px;padding:12px;text-decoration:none;font-size:15.5px;margin-top:10px}
 </style></head><body>
 <header><img src="icons/icon-192.png" alt="لوگوی لرن‌یار"><div><h1>راهنمای نصب لرن‌یار</h1><p>چند قدم ساده، فقط بار اول</p></div></header>
 <main>
-<div class="note ok">لرن‌یار از Google Play یا بازار نصب نمی‌شود و فایلش را مستقیم دریافت می‌کنید. برای همین گوشی بار اول هشدار می‌دهد. این طبیعی است و با این قدم‌ها برطرف می‌شود.</div>
+<div class="note ok"><b>چرا گوشی هشدار می‌دهد؟</b> لرن‌یار در Google Play نیست و فایلش را مستقیم از ما می‌گیرید. اندروید برای هر برنامه‌ای که از بیرون Google Play بیاید هشدار نشان می‌دهد. این پیام به معنی ویروسی بودن برنامه نیست و با قدم‌های زیر رد می‌شود.</div>
+<div class="note red"><b>مهم:</b> فایل را فقط از خود ما بگیرید (تلگرام <a href="https://t.me/lernyar66" dir="ltr">@lernyar66</a>). فایلی را که از کانال یا شخص دیگری رسیده است نصب نکنید.</div>
 
-<h2>📱 گوشی اندروید</h2>
-<div class="step"><span class="n">۱</span><div><b>فایل را باز کنید</b><p>روی فایل <span class="en">lernyar-….apk</span> که در تلگرام یا واتس‌اپ دریافت کرده‌اید بزنید. اگر باز نشد، از برنامه‌ی «فایل‌ها» (<span class="en">Files</span>) در پوشه‌ی <span class="en">Download</span> پیدایش کنید.</p></div></div>
-<div class="step"><span class="n">۲</span><div><b>پیام «نصب برنامه‌های ناشناس»</b><p>اگر پیامی مثل <span class="en">For your security, your phone is not allowed to install unknown apps from this source</span> آمد، روی <span class="en">Settings</span> (تنظیمات) بزنید.</p></div></div>
-<div class="step"><span class="n">۳</span><div><b>اجازه بدهید</b><p>کلید <span class="en">Allow from this source</span> (اجازه از این منبع) را روشن کنید و با دکمه‌ی برگشت گوشی برگردید.</p></div></div>
-<div class="step"><span class="n">۴</span><div><b>نصب</b><p>روی <span class="en">Install</span> (نصب) بزنید و چند ثانیه صبر کنید.</p></div></div>
-<div class="step"><span class="n">۵</span><div><b>اگر Play Protect هشدار داد</b><p>اگر پیامی از <span class="en">Google Play Protect</span> آمد، روی <span class="en">More details</span> (جزئیات بیشتر) و بعد <span class="en">Install anyway</span> (در هر صورت نصب شود) بزنید. اگر پرسید فایل را برای بررسی بفرستد، <span class="en">Don't send</span> را بزنید.</p></div></div>
-<div class="step"><span class="n">۶</span><div><b>باز کردن</b><p>روی <span class="en">Open</span> بزنید. آیکون لرن‌یار حالا در فهرست برنامه‌های گوشی است.</p></div></div>
+<h2>📱 نصب روی گوشی اندروید</h2>
+<div class="step"><span class="n">۱</span><div style="flex:1"><b>فایل را باز کنید</b><p>روی فایل <span class="en">lernyar-….apk</span> بزنید. اگر باز نشد، برنامه‌ی «فایل‌ها» (<span class="en">Files</span>) را باز کنید و آن را در پوشه‌ی <span class="en">Download</span> پیدا کنید.</p></div></div>
+<div class="step"><span class="n">۲</span><div style="flex:1"><b>پیام «برنامه‌ی ناشناس»: تنظیمات را بزنید</b><p>گوشی می‌گوید اجازه‌ی نصب از این منبع را ندارد. روی <span class="en">Settings</span> (تنظیمات) بزنید.</p><div class="dlg"><p>For your security, your phone currently isn’t allowed to install unknown apps from this source.</p><div class="bt"><span>Cancel</span><span class="hit">Settings</span></div></div></div></div>
+<div class="step"><span class="n">۳</span><div style="flex:1"><b>کلید اجازه را روشن کنید</b><p>کلید <span class="en">Allow from this source</span> (اجازه از این منبع) را روشن کنید. بعد یک بار دکمه‌ی برگشت گوشی را بزنید.</p><div class="dlg"><div class="tg"><span>Allow from this source</span><i class="sw"></i></div></div></div></div>
+<div class="step"><span class="n">۴</span><div style="flex:1"><b>نصب را بزنید</b><p>روی <span class="en">Install</span> (نصب) بزنید و چند ثانیه صبر کنید.</p></div></div>
+<div class="step"><span class="n">۵</span><div style="flex:1"><b>اگر Play Protect جلوی نصب را گرفت</b><p>اول <span class="en">More details</span> (جزئیات بیشتر) و بعد <span class="en">Install anyway</span> (در هر صورت نصب شود) را بزنید. دکمه‌ی دوم تا وقتی اولی را نزنید دیده نمی‌شود.</p><div class="dlg"><b>Unsafe app blocked</b><p>Play Protect doesn’t recognize this app’s developer.</p><span class="ln hit">More details</span><div class="bt"><span class="hit">Install anyway</span><span>OK</span></div></div><p class="cap">متن پیام در گوشی‌های مختلف کمی فرق دارد. در گوشی آلمانی: <span class="en">Weitere Details</span> و <span class="en">Trotzdem installieren</span></p><p style="margin-top:8px">اگر به‌جای آن پیشنهاد بررسی داد (<span class="en">Scan app</span>)، آن را بزنید، کمی صبر کنید و بعد <span class="en">Install</span> را بزنید.</p></div></div>
+<div class="step"><span class="n">۶</span><div style="flex:1"><b>باز کردن</b><p>روی <span class="en">Open</span> بزنید. از این به بعد لرن‌یار در فهرست برنامه‌های گوشی است.</p></div></div>
+<h2>🛠 چه پیامی می‌بینید؟</h2>
+<p style="font-size:14px;color:#3B4466;margin:0 4px 10px">اگر نصب نشد، روی پیامی بزنید که در گوشی خود می‌بینید.</p>
+<details><summary><span>گوشی سامسونگ: Auto Blocker نمی‌گذارد</span></summary><div class="in"><ol><li>به <span class="en">Settings › Security and privacy › Auto Blocker</span> بروید.</li><li>آن را خاموش کنید.</li><li>لرن‌یار را نصب کنید.</li><li>دوباره Auto Blocker را روشن کنید.</li></ol></div></details>
+<details><summary><span>گوشی شیائومی، ردمی یا پوکو: صفحه‌ی بررسی امنیتی</span></summary><div class="in"><p>چند ثانیه صبر کنید تا دکمه فعال شود. بعد <span class="en">Install anyway</span> یا «ادامه‌ی نصب» را بزنید.</p></div></details>
+<details><summary><span>App not installed (برنامه نصب نشد)</span></summary><div class="in"><p>به‌ترتیب این‌ها را امتحان کنید:</p><ol><li>حافظه‌ی گوشی را نگاه کنید. اگر پر است، کمی جا باز کنید.</li><li>فایل را پاک کنید و دوباره از ما بگیرید. شاید کامل دانلود نشده باشد.</li><li>گوشی را یک بار خاموش و روشن کنید و دوباره نصب کنید.</li></ol><p>اگر لرن‌یار از قبل روی گوشی شماست، آن را پاک نکنید، چون پیشرفتتان پاک می‌شود. اول به ما پیام بدهید.</p></div></details>
+<details><summary><span>Problem parsing the package یا Package appears to be invalid</span></summary><div class="in"><p>فایل ناقص دانلود شده یا اندروید گوشی قدیمی است. فایل را پاک کنید و دوباره دانلود کنید. لرن‌یار به اندروید ۸ یا بالاتر نیاز دارد. نسخه‌ی اندروید را در <span class="en">Settings › About phone</span> می‌بینید.</p><p>اگر گوشی قدیمی‌تر است، از نسخه‌ی وب استفاده کنید (پایین همین صفحه).</p></div></details>
+<details><summary><span>پیام درباره‌ی سازنده‌ی تأییدنشده (unverified developer)</span></summary><div class="in"><p>گوگل از سال ۲۰۲۷ در بعضی گوشی‌ها این مرحله را اضافه می‌کند. اگر دکمه‌ی <span class="en">Install anyway</span> نبود، یک بار این کار را انجام دهید:</p><ol><li>در <span class="en">Settings › About phone</span> هفت بار روی <span class="en">Build number</span> بزنید تا <span class="en">Developer options</span> باز شود.</li><li>در <span class="en">Settings › System › Developer options</span> گزینه‌ی <span class="en">Allow apps from unverified developers</span> را روشن کنید و قدم‌های روی صفحه را انجام دهید.</li><li>گوشی دوباره روشن می‌شود و باید ۲۴ ساعت صبر کنید.</li><li>بعد از آن فایل را دوباره باز کنید و <span class="en">Install anyway</span> را بزنید.</li></ol><p>اگر کسی تلفنی شما را به این کار وادار می‌کند، انجامش ندهید. تا آن زمان می‌توانید از نسخه‌ی وب استفاده کنید.</p></div></details>
+<details><summary><span>Harmful app blocked (برنامه‌ی مضر)</span></summary><div class="in"><p>نصب را ادامه ندهید و فایل را پاک کنید. احتمال دارد فایل دستکاری شده باشد. عکس صفحه را برای ما بفرستید تا فایل اصلی را بدهیم.</p></div></details>
+<details><summary><span>پیام دیگری می‌بینم</span></summary><div class="in"><p>از صفحه عکس بگیرید و همراه با مدل گوشی در تلگرام برای <a href="https://t.me/lernyar66" dir="ltr">@lernyar66</a> بفرستید.</p></div></details>
 
-<div class="note"><b>گوشی سامسونگ:</b> اگر با وجود این قدم‌ها نصب نشد و نوشت <span class="en">Auto Blocker</span> جلوی نصب را گرفته، به <span class="en">Settings › Security and privacy › Auto Blocker</span> بروید، آن را موقتاً خاموش کنید، اپ را نصب کنید و دوباره روشنش کنید.</div>
-<div class="note"><b>گوشی شیائومی / پوکو / ردمی:</b> اگر صفحه‌ی بررسی امنیتی آمد، کمی صبر کنید و بعد <span class="en">Install anyway</span> یا «ادامه‌ی نصب» را بزنید.</div>
-<div class="note ok"><b>نسخه‌ی جدید:</b> برای به‌روزرسانی، فایل جدید را مثل همین بار نصب کنید (بدون پاک کردن نسخه‌ی قبلی). پیشرفت شما پاک نمی‌شود. لطفاً هیچ‌وقت اپ را قبل از نصب نسخه‌ی جدید حذف نکنید.</div>
+<div class="note"><b>Play Protect را خاموش نکنید.</b> برای نصب لرن‌یار لازم نیست و از گوشی شما محافظت می‌کند. بعد از نصب می‌توانید کلید <span class="en">Allow from this source</span> را هم دوباره خاموش کنید.</div>
+<div class="note ok"><b>نسخه‌ی جدید:</b> فایل جدید را روی نسخه‌ی قبلی نصب کنید. پیشرفت شما می‌ماند. برنامه را قبل از آن حذف نکنید.</div>
+
+<h2>🌐 بدون نصب فایل</h2>
+<div class="note" style="background:#fff">اگر نصب نشد، لرن‌یار را همین حالا در مرورگر باز کنید. در Chrome از منوی سه‌نقطه <span class="en">Add to Home screen</span> (افزودن به صفحه‌ی اصلی) را بزنید تا آیکونش روی گوشی بیاید.<a class="btn" href="./">باز کردن نسخه‌ی وب</a><p class="cap">پیشرفت نسخه‌ی وب و برنامه‌ی نصبی جدا از هم ذخیره می‌شود.</p></div>
 
 <h2>🍏 آیفون</h2>
 <div class="step"><span class="n">۱</span><div><b>در Safari باز کنید</b><p>این آدرس را در مرورگر <span class="en">Safari</span> باز کنید (نه Chrome): <a href="https://lernyar66-cell.github.io" dir="ltr">lernyar66-cell.github.io</a></p></div></div>
