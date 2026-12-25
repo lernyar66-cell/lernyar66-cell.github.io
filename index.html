@@ -2257,7 +2257,9 @@ html.dk #s-fav .favrow .res{box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 20px -10
 </head>
 <body data-scr="home">
 <header class="bar"><h1 id="ttl"><span class="brand"><svg viewBox="0 0 100 100" role="img" aria-label="لوگوی لرن‌یار"><path d="M23 0H79L100 21V77A23 23 0 0 1 77 100H23A23 23 0 0 1 0 77V23A23 23 0 0 1 23 0Z" fill="#fff"></path><path d="M79 0V14A7 7 0 0 0 86 21H100Z" fill="#D6E2FF"></path><g transform="translate(50 50) scale(.74) translate(-52.5 -53.5)"><path d="M33 18v40a10 10 0 0 0 10 10h29" fill="none" stroke="#2459D6" stroke-width="14" stroke-linecap="round"></path><circle cx="45" cy="88" r="8" fill="#F5B32F"></circle><circle cx="63" cy="88" r="8" fill="#FF7A59"></circle></g></svg><span class="bw"><b>لرن‌یار</b></span><span class="lang" title="آلمانی">DE</span><span class="pair"><b>DE → FA</b><i>آلمانی به فارسی</i></span></span></h1><div class="subbar" id="subbar" hidden=""><button class="back" id="back" aria-label="بازگشت" data-n="1">› داشبورد</button><h2 id="ttl2"></h2><span class="sp"></span></div><div class="lytag fa"><b>یار آموزشی تو</b><small>برای یادگیری زبان آلمانی</small></div></header><script>/* نمای خانه از همان لحظه‌ی اول با طرح کنونی؛ اگر ظاهر ذخیره‌شده از همین طرح باشد، همان نشان داده می‌شود */
-var LYS=null;try{LYS=JSON.parse(localStorage.getItem('ly_snap')||'null');if(LYS&&LYS.d!=='rd2')LYS=null;}catch(e){}
+/* شماره‌ی نسخه: با هر انتشار همین یک جا عوض شود. ظاهر ذخیره‌شده‌ی خانه فقط برای همان نسخه به کار می‌رود، وگرنه متن قدیمی می‌ماند */
+var LY_BID='2026-12-25-mobile14';
+var LYS=null;try{LYS=JSON.parse(localStorage.getItem('ly_snap')||'null');if(LYS&&(LYS.d!=='rd2'||LYS.b!==LY_BID))LYS=null;}catch(e){}
 try{if(LYS&&LYS.h)document.querySelector('header.bar').innerHTML=LYS.h;}catch(e){}
 try{var LYB=Math.ceil(document.querySelector('header.bar').getBoundingClientRect().bottom);if(LYB>20){document.body.style.setProperty('--lyhh',LYB+'px');document.documentElement.style.setProperty('--lyhh',LYB+'px');}}catch(e){}</script>
 <main>
@@ -2710,7 +2712,7 @@ const Store = {
 };
 /* نسخه‌ی آزمایشی: با هر ساخت تازه، همه‌ی آمار و پیشرفت صفر می‌شود.
    پیش از انتشار نهایی RESET_ON_NEW_BUILD را false کن. */
-const BUILD_ID = '2026-12-25-mobile13', RESET_ON_NEW_BUILD = false;
+const BUILD_ID = LY_BID, RESET_ON_NEW_BUILD = false;
 try {
   if (RESET_ON_NEW_BUILD && localStorage.getItem('dl_build') !== BUILD_ID) {
     const ks = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k && k.startsWith('dl_')) ks.push(k); }
